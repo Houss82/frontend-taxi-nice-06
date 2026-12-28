@@ -66,6 +66,27 @@ export default function PlanDuSitePage() {
       icon: Phone,
       color: "text-purple-600",
     },
+    {
+      title: "Numéro Taxi Nice",
+      url: "/taxi-nice-numero",
+      description: "Coordonnées et appel direct Taxi Nice 06",
+      icon: Phone,
+      color: "text-purple-600",
+    },
+    {
+      title: "Tous les services",
+      url: "/services",
+      description: "Vue d'ensemble des prestations Taxi Nice 06",
+      icon: Car,
+      color: "text-blue-600",
+    },
+    {
+      title: "Tous les secteurs",
+      url: "/secteurs",
+      description: "Pages locales Nice, Monaco et Côte d'Azur",
+      icon: MapPin,
+      color: "text-indigo-600",
+    },
   ];
 
   const servicesPages = [
@@ -165,6 +186,11 @@ export default function PlanDuSitePage() {
       description: "Courses locales dans le centre-ville de Nice",
     },
     {
+      title: "Taxi Hôpital Pasteur 2",
+      url: "/secteurs/nice-hopital-pasteur-2",
+      description: "Transport médical vers le CHU Pasteur 2",
+    },
+    {
       title: "Taxi Cannes",
       url: "/secteurs/cannes",
       description: "Transferts Nice vers Cannes et Palais des Festivals",
@@ -173,6 +199,21 @@ export default function PlanDuSitePage() {
       title: "Taxi Antibes",
       url: "/secteurs/antibes",
       description: "Transferts Nice vers Antibes et Juan-les-Pins",
+    },
+    {
+      title: "Taxi Menton",
+      url: "/secteurs/menton",
+      description: "Transferts Nice vers Menton et la frontière italienne",
+    },
+    {
+      title: "Taxi Monaco",
+      url: "/secteurs/monaco",
+      description: "Transferts Nice vers Monaco, port Hercule et hôtels",
+    },
+    {
+      title: "Taxi Saint-Tropez",
+      url: "/secteurs/saint-tropez",
+      description: "Transferts Nice vers Saint-Tropez et le Golfe",
     },
   ];
 
@@ -326,7 +367,7 @@ export default function PlanDuSitePage() {
                   Voir le blog →
                 </div>
               </Link>
-              {allPosts.slice(0, 5).map((post) => (
+              {allPosts.map((post) => (
                 <Link
                   key={post.slug}
                   href={`/blog/${post.slug}`}

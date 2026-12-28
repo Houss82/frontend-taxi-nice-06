@@ -54,6 +54,27 @@ const sectors = [
       "Transferts vers frontière italienne, jardins remarquables et villas Belle Époque 24/7.",
     image: "/taxi-nice-menton-lamparo.jpeg",
   },
+  {
+    slug: "monaco",
+    name: "Monaco",
+    description:
+      "Transferts aéroport, port Hercule, gare et hôtels de la Principauté.",
+    image: "/gare-Monaco.jpeg",
+  },
+  {
+    slug: "saint-tropez",
+    name: "Saint-Tropez",
+    description:
+      "Transferts vers le port, Pampelonne et les communes du Golfe.",
+    image: "/Nice-saint-tropez.png",
+  },
+  {
+    slug: "nice-hopital-pasteur-2",
+    name: "Hôpital Pasteur 2",
+    description:
+      "Prise en charge vers le CHU Pasteur 2 pour rendez-vous et sorties.",
+    image: "/taxi-nice-pasteur.jpeg",
+  },
 ];
 
 export default function SecteursPage() {

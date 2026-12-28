@@ -94,6 +94,36 @@ export default function Footer() {
               Accueil
             </Link>
             <Link
+              href="/reservation"
+              className="text-white/80 hover:text-white transition-colors duration-200 text-sm"
+            >
+              Réservation
+            </Link>
+            <Link
+              href="/tarifs"
+              className="text-white/80 hover:text-white transition-colors duration-200 text-sm"
+            >
+              Tarifs
+            </Link>
+            <Link
+              href="/services/taxi-aeroport-nice"
+              className="text-white/80 hover:text-white transition-colors duration-200 text-sm"
+            >
+              Taxi aéroport
+            </Link>
+            <Link
+              href="/services/vsl"
+              className="text-white/80 hover:text-white transition-colors duration-200 text-sm"
+            >
+              Taxi conventionné
+            </Link>
+            <Link
+              href="/secteurs"
+              className="text-white/80 hover:text-white transition-colors duration-200 text-sm"
+            >
+              Secteurs
+            </Link>
+            <Link
               href="/plan-du-site"
               className="text-white/80 hover:text-white transition-colors duration-200 text-sm"
             >
