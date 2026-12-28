@@ -1,7 +1,7 @@
 # Plan de reconquête SEO Top 3 — Taxi Nice 06
 
 **Créé le :** 24 novembre 2026  
-**Dernière mise à jour :** 28 décembre 2026 (Phase 1 déployée en production — `a1a63d1` — rapport de production en attente de validation)  
+**Dernière mise à jour :** 28 décembre 2026 (Phase 2 maillage interne déployée en production — `6797f32`)  
 **Site canonique :** https://taxi-nice-06.com (sans www)  
 **Horizon :** 12 semaines (S1 = semaine du 24/11/2026)
 
@@ -211,6 +211,8 @@ GSC historique : 73 liens ; Home 48/22 domaines ; landing 6/6.
 | 2026-12-28 | Diagnostic GSC et fiche Google (chute des vues dès le 22/09 liée à la refonte européenne des résultats locaux). **Phase 1 assainissement technique et confiance** réalisée en local — **non commitée**. |
 | 2026-12-28 | **Finalisation Phase 1** en local : astérisques Markdown, liens excursions, JSON-LD Saint-Tropez, avis 213, audits Martinez / réseaux / cookies. Non commitée, non déployée. |
 | 2026-12-28 | **Phase 1 déployée** : `1234040` données structurées ; `f46eecb` corrections techniques ; `a1a63d1` avis 213. Vercel Production success. 107 URL sitemap HTTP 200. Home : 213 avis. |
+| 2026-12-28 | **Phase 2 maillage interne** réalisée en local, non commitée. Menus HTML, pagination blog, articles similaires, footer, plan du site, 14 liens éditoriaux vers la Home. Title/H1 Home inchangés. Lot 4 non démarré. |
+| 2026-12-28 | **Phase 2 déployée** : `aa18291` gitignore ; `999493f` menus ; `79b0ef0` pagination ; `0423ba7` similaires ; `1a7f1d0` footer/plan/secteurs ; `6797f32` 14 liens Home. Vercel Production success. 107 URL sitemap HTTP 200. Title/H1 stratégiques inchangés. |
 
 ---
 
@@ -233,6 +235,7 @@ GSC historique : 73 liens ; Home 48/22 domaines ; landing 6/6.
 - [x] Finalisation JSON-LD : `legalName`, logo landing, Saint-Tropez sans montant JSON-LD, image article chauffeur  
 - [x] Rich Results Test (mode Code, HTML local) — 8 pages valides  
 - [x] Phase 1 déployée : `1234040`, `f46eecb`, `a1a63d1` — production vérifiée le 28/12
+- [x] Phase 2 maillage interne — déployée le 28/12 (`aa18291` à `6797f32`), production vérifiée
 - [ ] Compléter les mentions légales à partir du Kbis, après confirmation que l'exploitant est MAYA LIMOUSINE SERVICES — chantier distinct prioritaire
 - [ ] Rich Results Test en production après déploiement (URL)  
 - [ ] Confirmer l'e-mail principal, puis harmoniser (contact, footer, JSON-LD)  
@@ -289,7 +292,7 @@ GSC historique : 73 liens ; Home 48/22 domaines ; landing 6/6.
 
 ---
 
-## 12. Préparation de la phase suivante (non appliquée)
+## 12. Constats GSC conservés pour le suivi
 
 ### Historique Title et H1 de la Home depuis juin 2026
 
@@ -336,28 +339,18 @@ Position moyenne de la Home canonique : « taxi nice » 14,6 (juin), 16,0 (sept.
 | taxis nice | `/reservation` | 0 | 6 | 30,5 |
 | taxis nice | `/tarifs` | 0 | 4 | 12,0 |
 
-### Pagination du blog (proposition)
+### Pagination du blog et menus — traités en Phase 2
 
-- Déplacer les métadonnées de `src/app/blog/layout.jsx` vers un `generateMetadata` dans `src/app/blog/page.jsx`.
-- `/blog?page=N` : canonical auto-référente et Title suffixé « Page N ».
-- `/blog?category=…` : conserver la canonical vers `/blog` ou passer en `noindex, follow`.
-- Renvoyer 404 pour une page hors limites.
-- Compléter avec la liste complète des articles dans `/plan-du-site` et des articles similaires de même catégorie.
-
-### Menus Services et Secteurs (proposition)
-
-- Rendre en permanence les deux sous-menus desktop de `src/components/Navbar.jsx` dans le HTML initial et les masquer en CSS (`hidden` / `invisible`), avec `aria-expanded` et `aria-controls`.
-- Garder le menu mobile conditionnel pour éviter les doublons.
-- Ajouter `/secteurs/monaco`, absent du menu Secteurs.
+Les propositions de pagination, de menus, de plan du site et d'articles similaires ont été déployées le 28/12/2026. Détail en section 15.
 
 ---
 
 ## 13. Prochaine séance
 
-1. Valider le rapport de production de la Phase 1.
+1. Suivre GSC après indexation de la Phase 2 (Home, pagination blog, landing aéroport), sans nouvelle optimisation immédiate.
 2. Chantier distinct prioritaire : mentions légales (Kbis) et consentement cookies, sans modifier prématurément Google Ads.
 3. Décider la redirection `/services/taxi-conventionne` → `/services/vsl`.
-4. Phase 2 uniquement après validation du rapport de production.
+4. Canonical Home des 404 : retirable via `not-found.jsx` sans toucher les pages valides ; non appliqué, les 404 restent `noindex`.
 5. Lot 4 uniquement après validation.
 
 ---
@@ -375,3 +368,167 @@ Position moyenne de la Home canonique : « taxi nice » 14,6 (juin), 16,0 (sept.
 - Mentions légales et cookies : chantiers distincts, suivi Ads inchangé.
 - `/services/taxi-conventionne` : aucune impression ni backlink GSC. Redirection proposée, non appliquée.
 - Build OK. Vercel Production success. 107 URL du sitemap en HTTP 200. Titles, H1 et canonicals inchangés.
+
+---
+
+## 15. Phase 2 — Optimisation du maillage interne (28/12/2026)
+
+**Statut :** déployée en production le 28/12/2026 (`aa18291`, `999493f`, `79b0ef0`, `0423ba7`, `1a7f1d0`, `6797f32`). Vercel Production success. Sauvegardes `.phase1-work/` et `.phase2-work/` conservées hors dépôt. Lot 4 non démarré.
+
+**Objectif :** mieux exploiter les 107 pages existantes pour renforcer la Home sur `taxi nice`, `taxi aéroport nice`, `taxi nice aéroport`, `taxi aeroport nice`, `taxi nice aeroport` et `taxis nice`, sans créer de contenu, sans modifier le Title ni le H1 de la Home, et sans transférer le ciblage principal vers la landing aéroport.
+
+### Avant / après (périmètre identique : 107 URL du sitemap + pagination `/blog?page=2` à `?page=9`, soit 115 URL)
+
+<table style="width: 100%; border-collapse: collapse; margin: 1.5rem 0;">
+<thead>
+<tr style="background-color: #f3f4f6;">
+<th style="padding: 12px; text-align: left; border: 1px solid #e5e7eb; font-weight: 600;">Contrôle</th>
+<th style="padding: 12px; text-align: left; border: 1px solid #e5e7eb; font-weight: 600;">Avant (production Phase 1)</th>
+<th style="padding: 12px; text-align: left; border: 1px solid #e5e7eb; font-weight: 600;">Après (Phase 2, local puis production)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong>Sitemap</strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">107 URL en HTTP 200</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">107 URL en HTTP 200</td>
+</tr>
+<tr style="background-color: #f9fafb;">
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong>Sous-menus desktop</strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">Absents du HTML initial ; 15 URL seulement après JavaScript ; Monaco absent</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">Présents dans le HTML initial, masqués en CSS ; vrais <code>href</code> ; Monaco ajouté</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong>Pagination <code>/blog?page=2</code></strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">Title identique à <code>/blog</code> ; canonical <code>/blog</code></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">Title « Page 2 » ; canonical auto-référente</td>
+</tr>
+<tr style="background-color: #f9fafb;">
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong>Pages blog hors limites</strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><code>?page=10</code> et <code>?page=99</code> en HTTP 200, contenu clampé</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">HTTP 404</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong>Filtres catégorie</strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">HTTP 200, canonical <code>/blog</code> ; catégorie inconnue = liste complète</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><code>noindex, follow</code>, canonical <code>/blog</code> ; catégorie inconnue = 404</td>
+</tr>
+<tr style="background-color: #f9fafb;">
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong>Articles similaires</strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">Toujours les 3 derniers articles</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">Sélection par thématique, destination, service et intention</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong>Plan du site HTML</strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">5 articles / 74 ; secteurs incomplets</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">74 / 74 articles ; Monaco, Menton, Saint-Tropez, Pasteur 2 ajoutés</td>
+</tr>
+<tr style="background-color: #f9fafb;">
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong>Orphelines / profondeur</strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">0 orpheline si pagination incluse ; profondeur max 3</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">0 orpheline ; profondeur max 2</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong>Title / H1 Home</strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">Taxi Nice | Courses et réservation 24h/24 ; Taxi Nice 06 / Courses à Nice, 24h/24</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">Inchangés</td>
+</tr>
+</tbody>
+</table>
+
+### Liens entrants, crawl identique des 115 URL
+
+<table style="width: 100%; border-collapse: collapse; margin: 1.5rem 0;">
+<thead>
+<tr style="background-color: #f3f4f6;">
+<th style="padding: 12px; text-align: left; border: 1px solid #e5e7eb; font-weight: 600;">Page</th>
+<th style="padding: 12px; text-align: left; border: 1px solid #e5e7eb; font-weight: 600;">Avant (pages / liens)</th>
+<th style="padding: 12px; text-align: left; border: 1px solid #e5e7eb; font-weight: 600;">Après (pages / liens)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong><code>/</code></strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">115 / 622 ; 106 pages du sitemap</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">115 / 636 ; 106 pages du sitemap</td>
+</tr>
+<tr style="background-color: #f9fafb;">
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong><code>/services/taxi-aeroport-nice</code></strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">59 / 92</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">115 / 319</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong><code>/services/vsl</code></strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">16 / 32</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">115 / 259</td>
+</tr>
+<tr style="background-color: #f9fafb;">
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong><code>/tarifs</code></strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">115 / 209</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">115 / 321</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong><code>/reservation</code></strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">115 / 455</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">115 / 567</td>
+</tr>
+<tr style="background-color: #f9fafb;">
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong><code>/secteurs/monaco</code></strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">13 / 17</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">115 / 134</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong><code>/secteurs/cannes</code></strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">14 / 14</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">115 / 129</td>
+</tr>
+<tr style="background-color: #f9fafb;">
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong><code>/secteurs/nice-gare</code></strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">83 / 106</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">115 / 221</td>
+</tr>
+<tr>
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong><code>/services</code></strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">14 / 17</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">115 / 133</td>
+</tr>
+<tr style="background-color: #f9fafb;">
+<td style="padding: 12px; border: 1px solid #e5e7eb;"><strong><code>/secteurs</code></strong></td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">86 / 91</td>
+<td style="padding: 12px; border: 1px solid #e5e7eb;">115 / 319</td>
+</tr>
+</tbody>
+</table>
+
+Avant comme après : 0 orpheline, 0 URL injoignable. Profondeur max 3 avant, 2 après. La hausse des pages sources vient surtout des sous-menus désormais présents dans le HTML initial, et du footer. Les 14 liens éditoriaux vers la Home utilisent des ancres variées. La landing aéroport reste liée depuis les articles aéroport.
+
+### Contrôles avant déploiement
+
+- Search Console, filtre `blog?category`, 16 mois (25/09/2025–26/12/2026) et 3 mois : 0 clic, 8 impressions, 5 URL (`taxi` 2, `local` 2, `guides` 2, `voyage` 1, `sante` 1). Trafic non significatif : `noindex, follow` conservé.
+- Canonicals lues dans le HTML initial : Home, landing, tarifs, VSL, réservation et articles inchangés ; `/blog` et `?page=1` → `/blog` ; pages 2–9 auto-référentes ; catégories → `/blog`.
+- 404 : le gabarit global hérite encore de la canonical Home. Un `not-found.jsx` pourrait la retirer sans modifier les métadonnées des pages valides. Non appliqué : pages déjà `noindex`, et consigne de ne pas engager de nouvelle optimisation.
+- 14 liens Home : placés dans « Liens utiles » ou en clôture, ancres variées, landing aéroport conservée. Aucun lien artificiel ajouté ailleurs.
+
+### Production
+
+Build local OK. Push `main` `d20751b..6797f32`. Vercel [HPajEwAptVuqfRNBmVftLNkGNaEJ](https://vercel.com/houssemkiller06s-projects/frontend-taxi-nice-06/HPajEwAptVuqfRNBmVftLNkGNaEJ) : Deployment has completed. Contrôle production : 107/107 sitemap HTTP 200 ; pagination 2–9 Title « Page N » et canonical auto-référente ; `?page=10` et catégorie inconnue en 404 ; catégories `noindex, follow` ; menus desktop dans le HTML initial, Monaco inclus ; similaires thématiques ; 3 articles sans suggestions ; plan du site 74/74 articles ; Titles et H1 des pages stratégiques inchangés ; 213 avis conservés.
+
+### Restrictions respectées
+
+- Title et H1 de la Home inchangés.
+- Aucune page créée, supprimée ou fusionnée.
+- Tarifs, formulaires, suivi des conversions, DNS, redirections, Google Ads et fiche Google inchangés.
+- Canonicals des articles inchangés.
+- Corrections de la Phase 1 conservées (213 avis, JSON-LD, identité 2016).
+- Lot 4 non démarré.
+
+### Anomalies restantes
+
+- 3 articles sans similaires, pour éviter des associations artificielles : partenaire Grasse, zones d'activité, quartiers en développement.
+- 7 articles avec moins de 3 similaires, faute de voisin assez proche.
+- Les pages 404 de listing blog (`?page=10`, catégorie inconnue) réutilisent le gabarit 404 global, dont le Title et la canonical de la Home. Le statut HTTP est bien 404.
+- Cannes n'a pas d'autre article Cannes : les similaires restent des guides aéroport génériques.
+
+### Fichiers
+
+`src/components/Navbar.jsx`, `src/components/Footer.jsx`, `src/app/blog/page.jsx`, `src/app/blog/layout.jsx`, `src/app/blog/metadata.js`, `src/app/blog/[slug]/page.jsx`, `src/app/plan-du-site/page.jsx`, `src/app/secteurs/page.jsx`, `src/app/secteurs/[slug]/page.jsx`, `src/lib/blogListing.js`, `src/lib/relatedPosts.js`, `.gitignore`, `PLAN_RECONQUETE_SEO_TOP3_2026_2027.md` et 14 articles.
