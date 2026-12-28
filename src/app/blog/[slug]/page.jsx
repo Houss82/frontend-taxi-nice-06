@@ -3,6 +3,7 @@ import Navbar from "@/components/Navbar.jsx";
 import SEOBreadcrumb from "@/components/SEOBreadcrumb.jsx";
 import ResponsiveTableWrapper from "@/components/ResponsiveTableWrapper.jsx";
 import { getAllPosts, getAllPostSlugs, getPostBySlug } from "@/lib/blog";
+import { getRelatedPosts } from "@/lib/relatedPosts";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -26,9 +27,8 @@ export default async function BlogPostPage({ params }) {
     notFound();
   }
 
-  // Récupérer les articles similaires (côté serveur)
   const allPosts = getAllPosts();
-  const relatedPosts = allPosts.filter((p) => p.slug !== slug).slice(0, 3);
+  const relatedPosts = getRelatedPosts(post, allPosts, 3);
 
   const formatDate = (dateString) => {
     const date = new Date(dateString);

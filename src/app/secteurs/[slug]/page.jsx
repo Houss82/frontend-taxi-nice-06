@@ -173,8 +173,7 @@ export default async function SecteurPage({ params }) {
       return slugMatch || titleMatch || excerptMatch || portMatch || lacassagneMatch;
     })
     .slice(0, 3);
-  const fallbackPosts =
-    relatedPosts.length > 0 ? relatedPosts : allPosts.slice(0, 3);
+  const fallbackPosts = relatedPosts;
 
   const formatDate = (dateString) =>
     new Date(dateString).toLocaleDateString("fr-FR", {
