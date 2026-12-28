@@ -1,7 +1,7 @@
 # Plan de reconquête SEO Top 3 — Taxi Nice 06
 
 **Créé le :** 24 novembre 2026  
-**Dernière mise à jour :** 28 novembre 2026 (Home phase 1 déployée — périmètre prudent)  
+**Dernière mise à jour :** 28 décembre 2026 (Phase 1 déployée en production — `a1a63d1` — rapport de production en attente de validation)  
 **Site canonique :** https://taxi-nice-06.com (sans www)  
 **Horizon :** 12 semaines (S1 = semaine du 24/11/2026)
 
@@ -75,7 +75,7 @@ Cohérent avec le recentrage Home : la Home progresse sur la requête aéroport 
 | 2026-11-24 | sans www 14,54 / www 2,26 | landing 40,45 | — | — | — | boutsdumonde → www | Lot 3 + GBP |
 | 2026-11-25 | 1–22/11 : www 2,36 / sw 14,65 | landing 39,80 ; Cannes 27,19 | — | — | — | 73 / Home 48 / landing 6 | Maillage + updatedAt |
 | 2026-11-28 | 24–26/11 : sw **10,64** (180 impr.) / www 2 (6 impr.) ; 17–23 : sw 17,21 | Home sw 20,68→**12,76** ; landing 38,50→**51,29** | voir Windsor | — | — | +visitezmoi.fr → Home (dofollow) | Stratégie Home-first ; Home phase 1 (avis 205 + tel) |
-| S4 | | | | | | | |
+| 2026-12-28 | Home 28/09–26/12 : 11,2 (4 022 impr.) | Home 28/09–26/12 : 16,3 ; landing 43,4 | 20 674 (28 j) | 96 (28 j) | 0,5 % | 76 liens / 34 domaines | Diagnostic GSC ; Phase 1 assainissement (local) |
 | S5 | | | | | | | |
 | S6 | | | | | | | |
 | S7 | | | | | | | |
@@ -110,6 +110,10 @@ Cohérent avec le recentrage Home : la Home progresse sur la requête aéroport 
 | Maillage Home/aéroport | Déployé `5b92b42` — **à conserver** |
 | Assistance Panne | Préservé |
 | Home phase 1 | Déployée `f99ab7b` (périmètre prudent) |
+| Avis 213 (Home) | Déployé `a1a63d1` |
+| JSON-LD phase 1 (18/12) | Déployé `1234040` |
+| Phase 1 assainissement et confiance (28/12) | Déployé `f46eecb` / `a1a63d1` |
+| Harmonisation identité (18/12) | Déployé `f46eecb` — « Entreprise immatriculée en 2016 », adresse, `sameAs` |
 
 ---
 
@@ -131,9 +135,46 @@ GSC historique : 73 liens ; Home 48/22 domaines ; landing 6/6.
 3. Sitemap 107 URLs ; lastmod = `updatedAt \|\| date`.  
 4. Dual-host analytics en voie de consolidation vers sans www (Windsor 24–26/11).
 
-### Point à vérifier ultérieurement (non traité en phase 1)
+### Données structurées — phase 1 (18/12/2026, déployée le 28/12)
 
-- **JSON-LD Offer aéroport** dans `StructuredData.jsx` : prix affiché `"À partir de 25€"`. Incohérence potentielle avec la grille GLC jour publiée sur `/tarifs` (Nice centre **40 €** forfait fixe). **Ne pas corriger sans validation** (métadonnée / schema).
+- **Entité unique** `https://taxi-nice-06.com/#organization` (LocalBusiness) : `name` « Taxi Nice 06 », `alternateName` « Taxi Nice Côte d'Azur ». `legalName` retiré à la finalisation (raison sociale non confirmée par un document officiel). `WebSite` : `name` « Taxi Nice 06 ».
+- **Copies supprimées** : `provider` des 3 offres globales, van-premium, Sophia, VSL, `/tarifs`, TaxiService Saint-Tropez ; `author` / `publisher` des 76 BlogPosting → `{"@id": "#organization"}`. `/taxi-nice-numero` fusionné via `@id`.
+- **Secteurs (10)** : `LocalBusiness` par ville → `TaxiService` (`provider` @id + `areaServed`) ; Monaco = City dans **Country Monaco** ; téléphone/adresse/GPS par ville retirés du JSON-LD.
+- **Logo** : `logo.png` (404) → `logo1.png` (logo officiel 500×500). Image Menton `taxi-menton.png` (404) → `taxi-nice-Menton.png` (image hero de la page).
+- **Tarifs JSON-LD** : « À partir de 25€ », « Selon barème CPAM », « À partir de 50€/heure » retirés ; offres sans prix, liées aux pages services (+ `/tarifs` pour l'aéroport). Offer vide de `/tarifs` supprimée. Point « Offer 25€ » **clos**.
+- **BreadcrumbList** : doublons inline van-premium et Sophia supprimés (1 seule via `SEOBreadcrumb`).
+- **Contrôles** : build OK, lint OK ; validator.schema.org 0 erreur / 0 avertissement (11 pages) ; 107 routes : titles, Hn, liens, metas, canonicals, texte visible, formulaires **identiques**.
+
+### Identité officielle (confirmée par le responsable, 18/12/2026)
+
+- Nom commercial **Taxi Nice 06** · 10 rue Blacas, 06000 Nice · +33 6 51 68 36 87 · 24h/24 7j/7 · 213 avis Google 5/5 (fiche Maps, 28/12/2026).
+- **Immatriculation (Kbis) : 2016.** Toutes les mentions « depuis 2008 » (Home ×2, About ×2, SeoContent ×2, Footer) → « Entreprise immatriculée en 2016 ». Pas de `foundingDate` (date de création non vérifiée).
+- **GPS** : 43.70082, 7.27022 vérifié via Base Adresse Nationale (10 Rue Blacas = 43.70082, 7.270204 → écart 1 m) — conservé.
+- **Adresse affichée** : footer (toutes pages) et carte « Adresse » de `/contact`, sans mention d'accueil du public. JSON-LD principal déjà conforme.
+- **sameAs** : Facebook, Instagram, LinkedIn supprimés (comptes inexistants) ; seul le lien Google Business Profile conservé. Aucun autre lien vers ces comptes dans le site.
+- **E-mails** : inchangés (attente de confirmation de l'adresse principale).
+
+### Finalisation JSON-LD avant déploiement (18/12/2026, déployée le 28/12)
+
+- `legalName` supprimé de l'entité `#organization` (aucune raison sociale officielle confirmée). Pas de `foundingDate`, pas d'`AggregateRating`.
+- Landing `/services/taxi-aeroport-nice` : **seule** la ligne `logo` du JSON-LD modifiée (`logo.png` 404 → `logo1.png`) — exception autorisée ; rien d'autre sur la landing.
+- TaxiService Saint-Tropez : phrase « Prix fixe garanti dès 280€. » retirée de la `description` JSON-LD ; Offer et montants retirés du JSON-LD le 28/12. Contenu visible de l'article inchangé.
+- Article `choisir-chauffeur-prive-nice` : `image` `/musée copie.jpeg` (404) → `/taxi-nice-musée-chagall-cimiez.jpeg` (même fichier renommé au commit `0622e83`, blob identique ; taxi devant le musée Chagall). Effet : héros, carte blog, `og:image` / `twitter:image` de cette page réparés.
+- **Contrôles** : build OK ; JSON-LD valide sur 107 routes, 0 ressource 404 (110 en prod) ; 107 routes vs production : titles, H1–H3, canonicals, liens internes, formulaires identiques ; seules différences = textes voulus (2016, adresse, 211 avis) + `og:image`/`twitter:image` de l'article chauffeur. Rich Results Test (mode Code, HTML local) : Home, contact, landing aéroport, Saint-Tropez, chauffeur privé, Monaco, numéro, van-premium → éléments valides, 0 erreur critique (avertissements non critiques : dates sans fuseau horaire des BlogPosting ; 2e LocalBusiness de `/contact`). validator.schema.org : inaccessible (HTTP 405 puis CAPTCHA) — non contourné. Responsive 1280/390/360 px sans débordement.
+
+### Anomalies restantes
+
+- `/contact` : JSON-LD converti en `ContactPage` rattaché à `#organization` (28/12). L'e-mail affiché reste `contact@taxi-nice-06.com` (≠ `taxiniceca@gmail.com`) — décision e-mail requise.
+- Landing `/services/taxi-aeroport-nice` : adresse partielle (Nice) dans son TaxiService (landing exclue ; logo corrigé).
+- Article `choisir-chauffeur-prive-nice` : avis lus depuis `GOOGLE_REVIEWS` (213). Restent non vérifiés : « Chauffeurs expérimentés (10+ ans) » ; « 1000+ clients satisfaits chaque mois ».
+- Saint-Tropez : JSON-LD sans montant. `/tarifs` inchangé : jour 280–310 €, nuit 340–360 €, `fixed: false`. L'article affiche encore 280–350 € selon le véhicule.
+- `/services/taxi-conventionne` : 404, 0 impression GSC sur 16 mois, URL inconnue de Google, aucun backlink externe. Redirection 301 vers `/services/vsl` proposée, non appliquée.
+- BlogPosting : `datePublished` / `dateModified` sans fuseau horaire (avertissement non critique Rich Results).
+- Repère Google Business Profile : vérifié le 28/12, emplacement correct (Plus Code P72C+84).
+- `/contact` : texte « obtenez des indications pour nous rejoindre » sous « Où Nous Trouver » + carte centrée sur la région — à revoir si l'adresse n'accueille pas de public.
+- CGV et politique de confidentialité : adresse « Nice, Côte d'Azur » — non modifiées. Mentions légales corrigées le 28/12.
+- `SeoContent` : « plus de 1000 clients satisfaits chaque mois » — affirmation non vérifiée, non modifiée.
+- Code mort : `config/seo.js` et `lib/metadata.js` assainis le 28/12 ; `scripts/validate-jsonld.js` (exemple d'AggregateRating) inchangé.
 
 ---
 
@@ -164,6 +205,12 @@ GSC historique : 73 liens ; Home 48/22 domaines ; landing 6/6.
 | 2026-11-25 | Maillage `5b92b42` ; updatedAt `8117b97` |
 | 2026-11-28 | Stratégie **Home-first** ; audit Home ; backlink visitezmoi |
 | 2026-11-28 | **Home phase 1 prudente déployée** — commit `f99ab7bfc210cddd7e9a1a7df5bf42a871e50368` : constante avis 205/5★ ; ReviewsSection ; tel Navbar desktop ; tel + lien GBP sous CTA hero. **Reportés** : bloc tarifs aéroport Home, carte Monaco, correction Schema Offer 25€. Prod vérifiée (canonical, H1/H2, JSON-LD Offer inchangé « À partir de 25€ »). |
+| 2026-12-18 | Avis 211/5★ et « Depuis 2008 » (local) ; audit JSON-LD complet ; **correction JSON-LD phase 1** réalisée en local (entité unique, secteurs TaxiService, logo, prix retirés, breadcrumbs dédoublonnés) — **non commitée**. |
+| 2026-12-18 | **Harmonisation identité** (local, non commitée) : Kbis 2016 → « Entreprise immatriculée en 2016 » (7 mentions 2008 remplacées) ; adresse 10 rue Blacas dans footer + `/contact` ; `sameAs` réduit au GBP ; GPS vérifié BAN. Structure SEO (title, Hn, liens, metas, canonicals, formulaires) identique sur 107 routes. |
+| 2026-12-18 | **Finalisation JSON-LD** (local, non commitée) : `legalName` retiré ; logo landing aéroport `logo1.png` (seule ligne modifiée) ; « Prix fixe garanti dès 280€ » retiré du JSON-LD Saint-Tropez ; image article chauffeur réparée. Rich Results Test (code) 8 pages valides ; validator.schema.org bloqué (CAPTCHA). Rapport remis — **en attente de validation avant commit/déploiement**. |
+| 2026-12-28 | Diagnostic GSC et fiche Google (chute des vues dès le 22/09 liée à la refonte européenne des résultats locaux). **Phase 1 assainissement technique et confiance** réalisée en local — **non commitée**. |
+| 2026-12-28 | **Finalisation Phase 1** en local : astérisques Markdown, liens excursions, JSON-LD Saint-Tropez, avis 213, audits Martinez / réseaux / cookies. Non commitée, non déployée. |
+| 2026-12-28 | **Phase 1 déployée** : `1234040` données structurées ; `f46eecb` corrections techniques ; `a1a63d1` avis 213. Vercel Production success. 107 URL sitemap HTTP 200. Home : 213 avis. |
 
 ---
 
@@ -181,16 +228,150 @@ GSC historique : 73 liens ; Home 48/22 domaines ; landing 6/6.
 
 - [ ] Bloc tarifs aéroport Home — **reporté**  
 - [ ] Carte Monaco Home — **reportée**  
-- [ ] Vérifier / corriger Schema Offer « À partir de 25€ » vs grille 40 € — **reporté**  
+- [x] Schema Offer « À partir de 25€ » retiré (JSON-LD phase 1)  
+- [x] Harmonisation identité : immatriculation 2016, adresse footer/contact, `sameAs`, GPS vérifié  
+- [x] Finalisation JSON-LD : `legalName`, logo landing, Saint-Tropez sans montant JSON-LD, image article chauffeur  
+- [x] Rich Results Test (mode Code, HTML local) — 8 pages valides  
+- [x] Phase 1 déployée : `1234040`, `f46eecb`, `a1a63d1` — production vérifiée le 28/12
+- [ ] Compléter les mentions légales à partir du Kbis, après confirmation que l'exploitant est MAYA LIMOUSINE SERVICES — chantier distinct prioritaire
+- [ ] Rich Results Test en production après déploiement (URL)  
+- [ ] Confirmer l'e-mail principal, puis harmoniser (contact, footer, JSON-LD)  
+- [ ] Préciser si l'adresse accueille du public (repère GBP vérifié le 28/12)  
+- [ ] À décider : adresse landing aéroport, dates BlogPosting avec fuseau, code mort
+- [ ] Consentement cookies / GA4 / Ads — chantier distinct, sans modifier Google Ads avant validation
+- [ ] Décider la redirection 301 `/services/taxi-conventionne` → `/services/vsl` (non appliquée)
 - [ ] Contact boutsdumonde  
 - [ ] Lot 4 — non démarré  
 - [ ] Mesure Lighthouse / CWV Home post-deploy  
 
 ---
 
-## 11. Prochaine séance
+## 11. Phase 1 — Assainissement technique et restauration de la confiance (28/12/2026)
 
-1. Mesurer 7–14 j Windsor/GSC (sans www uniquement).  
-2. Décider suite Home (tarifs aéroport / Monaco / schema) sans risquer le ranking.  
-3. Netlinking Home.  
-4. Lot 4 uniquement si la Home est stabilisée sur les requêtes O1.
+**Statut :** déployé en production le 28/12/2026 (`1234040`, `f46eecb`, `a1a63d1`).
+
+### Sécurisation
+
+- Production actuelle : commit `a1a63d1` (28/12/2026). Avant ce déploiement, la production était `70dc4b4` (28/11/2026) et affichait encore 205 avis.
+- Sauvegarde `.phase1-work/` conservée localement, hors dépôt Git.
+
+### Liens internes
+
+- 30 liens Markdown affichés en texte brut sur 18 pages sont désormais cliquables : 16 articles (rendu dans `src/lib/blog.js`) et 2 secteurs (Menton, Saint-Tropez).
+- `/services/taxi-conventionne` (404) → `/services/vsl`, la page « Taxi Conventionné Nice ».
+- 79 liens `/taxi-nice` → `/` : 74 via le gabarit d'article et 5 dans le contenu. Redirection `/taxi-nice` conservée.
+- Restant hors périmètre : 3 liens `/services/excursions` redirigés vers `/services/excursions-decouvertes`.
+
+### Confiance
+
+- Mentions légales : nom commercial Taxi Nice 06, adresse 10 rue Blacas, hébergeur Vercel Inc. (adresse publiée par Vercel). Placeholders, raison sociale non confirmée et forme juridique « Entreprise individuelle » retirés.
+- À confirmer avant publication : le lien Hoodspot du footer pointe vers le SIRET 819 218 751 00033, soit MAYA LIMOUSINE SERVICES (SAS, créée le 15/03/2016, siège au 10 rue Blacas).
+- Partenaires : compteur « 0+ » et mention « échange artificiel de liens » supprimés.
+- Jargon SEO et notes éditoriales internes retirés des articles publiés. Les brouillons de `content/blog/draft/` ne sont pas modifiés.
+
+### Données structurées
+
+- `@TaxiNice06` retiré des balises Twitter : ce compte X appartient à « TAXI NICE RIVIERA ».
+- Image `/foret-glc.jpeg` (404) sur `/services` et `/services/excursions-decouvertes` → `/taxi-randonne-foret-glc.jpeg`, même fichier renommé au commit `682c6ec`.
+- `/contact` : `ContactPage` rattaché à `#organization` et `#website`.
+- Aucune note ni aucun prix ajouté. L'Offer 280 € de Saint-Tropez reste en attente de décision.
+
+### Contrôles
+
+- `npm run build` réussi.
+- 107 pages du sitemap en HTTP 200 ; 123 destinations internes vérifiées, aucune 404.
+- JSON-LD valide sur les 107 pages ; 276 images référencées, toutes présentes.
+- Avant/après : Titles, canonicals et robots identiques ; 7 meta descriptions (extraits d'articles) et 5 pages avec un H2/H3 modifié ; aucun lien perdu ; 30 liens ajoutés. Landing aéroport et `/tarifs` inchangées.
+
+### Fichiers modifiés par cette phase
+
+`src/lib/blog.js`, `src/lib/seo.js`, `src/lib/metadata.js`, `src/config/seo.js`, `src/app/blog/[slug]/page.jsx`, `src/app/secteurs/[slug]/page.jsx`, `src/app/contact/page.jsx`, `src/app/mentions-legales/page.jsx`, `src/app/partenaires/page.jsx`, `src/app/services/page.jsx`, `src/app/services/excursions-decouvertes/page.jsx`, `PLAN_RECONQUETE_SEO_TOP3_2026_2027.md` et 55 articles de `content/blog/`.
+
+---
+
+## 12. Préparation de la phase suivante (non appliquée)
+
+### Historique Title et H1 de la Home depuis juin 2026
+
+| Période | Title | H1 |
+|---------|-------|----|
+| Juin → 28/09/2026 | Taxi Nice – Aéroport, gare, CPAM & VSL 24h/24 \| Taxi Nice 06 | Taxi Nice 06 Transferts Aéroport & VSL Conventionnés |
+| Depuis le 28/09/2026 (`ea49177`) | Taxi Nice \| Courses et réservation 24h/24 \| Taxi Nice 06 | Taxi Nice 06 Courses à Nice, 24h/24 |
+
+Position moyenne de la Home canonique : « taxi nice » 14,6 (juin), 16,0 (sept.), 13,3 (oct.), 12,4 (nov.) ; « taxi aéroport nice » 7,4 (juin), 17,8 (sept.), 19,6 (oct.), 18,0 (nov.). Depuis le 24/11, ces chiffres mélangent la fiche Google et le résultat organique.
+
+### Pages potentiellement concurrentes (GSC, 28/09–26/12/2026)
+
+| Requête | Page | Clics | Impressions | Position |
+|---------|------|-------|-------------|----------|
+| taxi nice | `/` | 30 | 4 022 | 11,2 |
+| taxi nice | `/reservation` | 6 | 309 | 26,7 |
+| taxi nice | `/blog/taxi-nice-nord` | 0 | 41 | 24,1 |
+| taxi nice | `/blog/taxi-liberation-nice` | 0 | 22 | 10,7 |
+| taxi nice | `/blog/reserver-taxi-nice-guide` | 0 | 13 | 23,5 |
+| taxi nice | `/blog/taxi-promenade-des-anglais-nice` | 0 | 12 | 17,0 |
+| taxi nice | `/secteurs/nice-gare` | 0 | 12 | 18,2 |
+| taxi nice | `/secteurs/nice-centre-ville` | 0 | 9 | 15,7 |
+| taxi aéroport nice | `/` | 26 | 494 | 16,3 |
+| taxi aéroport nice | `/services/taxi-aeroport-nice` | 0 | 133 | 43,4 |
+| taxi aéroport nice | `/blog/taxi-aeroport-nice-cannes` | 0 | 66 | 23,2 |
+| taxi aéroport nice | `/blog/taxi-aeroport-nice-cap-d-ail` | 0 | 20 | 22,2 |
+| taxi aéroport nice | `/blog/taxi-nice-nord` | 0 | 17 | 25,5 |
+| taxi aéroport nice | `/reservation` | 0 | 14 | 72,9 |
+| taxi aéroport nice | `/blog/taxi-aeroport-nice-beaulieu` | 0 | 8 | 15,2 |
+| taxi aéroport nice | `/blog/taxi-aeroport-nice-saint-tropez` | 0 | 7 | 9,1 |
+| taxi nice aéroport | `/` | 0 | 105 | 9,6 |
+| taxi nice aéroport | `/services/taxi-aeroport-nice` | 0 | 12 | 35,3 |
+| taxi nice aéroport | `/blog/taxi-aeroport-nice-cannes` | 1 | 4 | 14,2 |
+| taxi aeroport nice | `/` | 1 | 148 | 16,7 |
+| taxi aeroport nice | `/services/taxi-aeroport-nice` | 0 | 23 | 39,5 |
+| taxi aeroport nice | `/blog/guide-transfert-aeroport-nice` | 0 | 21 | 13,6 |
+| taxi aeroport nice | `/blog/taxi-nice-nord` | 0 | 10 | 21,2 |
+| taxi aeroport nice | `/reservation` | 0 | 8 | 60,4 |
+| taxi aeroport nice | `/tarifs` | 0 | 7 | 12,1 |
+| taxi nice aeroport | `/` | 0 | 328 | 12,5 |
+| taxi nice aeroport | `/services/taxi-aeroport-nice` | 0 | 19 | 40,8 |
+| taxi nice aeroport | `/blog/taxi-nice-nord` | 0 | 11 | 14,7 |
+| taxis nice | `/` | 0 | 258 | 10,2 |
+| taxis nice | `/reservation` | 0 | 6 | 30,5 |
+| taxis nice | `/tarifs` | 0 | 4 | 12,0 |
+
+### Pagination du blog (proposition)
+
+- Déplacer les métadonnées de `src/app/blog/layout.jsx` vers un `generateMetadata` dans `src/app/blog/page.jsx`.
+- `/blog?page=N` : canonical auto-référente et Title suffixé « Page N ».
+- `/blog?category=…` : conserver la canonical vers `/blog` ou passer en `noindex, follow`.
+- Renvoyer 404 pour une page hors limites.
+- Compléter avec la liste complète des articles dans `/plan-du-site` et des articles similaires de même catégorie.
+
+### Menus Services et Secteurs (proposition)
+
+- Rendre en permanence les deux sous-menus desktop de `src/components/Navbar.jsx` dans le HTML initial et les masquer en CSS (`hidden` / `invisible`), avec `aria-expanded` et `aria-controls`.
+- Garder le menu mobile conditionnel pour éviter les doublons.
+- Ajouter `/secteurs/monaco`, absent du menu Secteurs.
+
+---
+
+## 13. Prochaine séance
+
+1. Valider le rapport de production de la Phase 1.
+2. Chantier distinct prioritaire : mentions légales (Kbis) et consentement cookies, sans modifier prématurément Google Ads.
+3. Décider la redirection `/services/taxi-conventionne` → `/services/vsl`.
+4. Phase 2 uniquement après validation du rapport de production.
+5. Lot 4 uniquement après validation.
+
+---
+
+## 14. Finalisation de la Phase 1 (28/12/2026)
+
+**Statut :** déployé en production le 28/12/2026. Sauvegarde `.phase1-work/` conservée localement, hors dépôt.
+
+- Astérisques Markdown rendus en gras. Contrôle production : 0 occurrence visible.
+- 3 liens `/services/excursions` → `/services/excursions-decouvertes`. Redirection conservée.
+- Saint-Tropez : JSON-LD sans montant. `/tarifs` inchangé.
+- Téléphone Hôtel Martinez `04 93 90 12 34` confirmé sur la page officielle Hyatt. Conservé.
+- Comptes sociaux tiers absents du HTML de production.
+- Constante `GOOGLE_REVIEWS` : 213 avis. Home et article chauffeur affichent 213.
+- Mentions légales et cookies : chantiers distincts, suivi Ads inchangé.
+- `/services/taxi-conventionne` : aucune impression ni backlink GSC. Redirection proposée, non appliquée.
+- Build OK. Vercel Production success. 107 URL du sitemap en HTTP 200. Titles, H1 et canonicals inchangés.
