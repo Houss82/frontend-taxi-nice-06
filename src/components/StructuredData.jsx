@@ -1,3 +1,5 @@
+const ORGANIZATION_ID = "https://taxi-nice-06.com/#organization";
+
 export default function StructuredData() {
   const structuredData = [
     // Données structurées principales de l'entreprise
@@ -6,15 +8,15 @@ export default function StructuredData() {
     {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "@id": "https://taxi-nice-06.com/#organization",
-      name: "Taxi Nice Côte d'Azur",
-      alternateName: "Taxi Nice 06",
+      "@id": ORGANIZATION_ID,
+      name: "Taxi Nice 06",
+      alternateName: "Taxi Nice Côte d'Azur",
       description:
         "Chauffeur privé 24/7 à Nice et Côte d'Azur. Transferts Aéroport Nice, Hôtels, taxi conventionné CPAM, Excursions. Mercedes GLC et Van Premium. Service professionnel et fiable.",
       url: "https://taxi-nice-06.com",
       telephone: "+33 6 51 68 36 87",
       email: "taxiniceca@gmail.com",
-      logo: "https://taxi-nice-06.com/logo.png",
+      logo: "https://taxi-nice-06.com/logo1.png",
       image: "https://taxi-nice-06.com/bg-image.png",
       address: {
         "@type": "PostalAddress",
@@ -68,25 +70,22 @@ export default function StructuredData() {
           },
         },
       ],
+      // Catalogue de services sans prix : les tarifs vérifiés sont publiés sur /tarifs.
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Services de Transport",
         itemListElement: [
           {
             "@type": "Offer",
+            url: "https://taxi-nice-06.com/tarifs",
             itemOffered: {
               "@type": "Service",
               name: "Transfert Aéroport Nice",
               description:
                 "Transfert depuis et vers l'aéroport de Nice Côte d'Azur",
-              provider: {
-                "@type": "LocalBusiness",
-                name: "Taxi Nice Côte d'Azur",
-              },
+              url: "https://taxi-nice-06.com/services/taxi-aeroport-nice",
+              provider: { "@id": ORGANIZATION_ID },
             },
-            price: "À partir de 25€",
-            priceCurrency: "EUR",
-            availability: "https://schema.org/InStock",
           },
           {
             "@type": "Offer",
@@ -96,14 +95,8 @@ export default function StructuredData() {
               description:
                 "Transport médical assis à Nice pour rendez-vous médicaux et soins réguliers",
               url: "https://taxi-nice-06.com/services/vsl",
-              provider: {
-                "@type": "LocalBusiness",
-                name: "Taxi Nice Côte d'Azur",
-              },
+              provider: { "@id": ORGANIZATION_ID },
             },
-            price: "Selon barème CPAM",
-            priceCurrency: "EUR",
-            availability: "https://schema.org/InStock",
           },
           {
             "@type": "Offer",
@@ -111,23 +104,13 @@ export default function StructuredData() {
               "@type": "Service",
               name: "Excursions Côte d'Azur",
               description: "Visites touristiques et excursions dans la région",
-              provider: {
-                "@type": "LocalBusiness",
-                name: "Taxi Nice Côte d'Azur",
-              },
+              url: "https://taxi-nice-06.com/services/excursions-decouvertes",
+              provider: { "@id": ORGANIZATION_ID },
             },
-            price: "À partir de 50€/heure",
-            priceCurrency: "EUR",
-            availability: "https://schema.org/InStock",
           },
         ],
       },
-      sameAs: [
-        "https://maps.app.goo.gl/UzPCMHMeFYZaeZNH8",
-        "https://www.facebook.com/taxi-nice-cote-dazur",
-        "https://www.instagram.com/taxi_nice_cote_dazur",
-        "https://www.linkedin.com/company/taxi-nice-cote-dazur",
-      ],
+      sameAs: ["https://maps.app.goo.gl/UzPCMHMeFYZaeZNH8"],
     },
     // Données structurées pour le site web
     {
@@ -135,11 +118,12 @@ export default function StructuredData() {
       "@type": "WebSite",
       "@id": "https://taxi-nice-06.com/#website",
       url: "https://taxi-nice-06.com",
-      name: "Taxi Nice Côte d'Azur",
+      name: "Taxi Nice 06",
+      alternateName: "Taxi Nice Côte d'Azur",
       description:
         "Site officiel du service de taxi premium à Nice et Côte d'Azur",
       publisher: {
-        "@id": "https://taxi-nice-06.com/#organization",
+        "@id": ORGANIZATION_ID,
       },
       inLanguage: "fr-FR",
     },

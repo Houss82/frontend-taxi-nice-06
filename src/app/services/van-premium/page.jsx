@@ -63,35 +63,13 @@ export default function VanPremiumPage() {
     description:
       "Transport de groupe en van avec chauffeur à Nice et sur la Côte d'Azur.",
     serviceType: "Taxi van et transport de groupe",
-    provider: {
-      "@type": "LocalBusiness",
-      name: "Taxi Nice Côte d'Azur",
-      url: "https://taxi-nice-06.com",
-      telephone: "+33651683687",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Nice",
-        addressRegion: "Provence-Alpes-Côte d'Azur",
-        addressCountry: "FR",
-      },
-    },
+    provider: { "@id": "https://taxi-nice-06.com/#organization" },
     areaServed: [
       { "@type": "City", name: "Nice" },
       { "@type": "City", name: "Cannes" },
       { "@type": "City", name: "Monaco" },
       { "@type": "City", name: "Antibes" },
     ],
-  };
-
-  const breadcrumbJson = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: breadcrumbItems.map((item, index) => ({
-      "@type": "ListItem",
-      position: index + 1,
-      name: item.name,
-      item: `https://taxi-nice-06.com${item.url}`,
-    })),
   };
 
   const faqJson = {
@@ -437,10 +415,6 @@ export default function VanPremiumPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(taxiServiceJson) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJson) }}
       />
       <script
         type="application/ld+json"

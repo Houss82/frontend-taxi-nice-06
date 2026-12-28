@@ -12,15 +12,15 @@ export const seoConfig = {
     phone: "+33 6 51 68 36 87",
     email: "taxiniceca@gmail.com",
     address: {
-      street: "Nice, Côte d'Azur",
+      street: "10 rue Blacas",
       city: "Nice",
       region: "Provence-Alpes-Côte d'Azur",
       postalCode: "06000",
       country: "FR",
     },
     coordinates: {
-      latitude: "43.7102",
-      longitude: "7.2620",
+      latitude: "43.70082",
+      longitude: "7.27022",
     },
   },
 
@@ -166,10 +166,6 @@ export const seoConfig = {
   // Configuration des réseaux sociaux et Google Business
   social: {
     googleBusiness: "https://maps.app.goo.gl/UzPCMHMeFYZaeZNH8",
-    facebook: "https://www.facebook.com/taxi-nice-cote-dazur",
-    instagram: "https://www.instagram.com/taxi_nice_cote_dazur",
-    linkedin: "https://www.linkedin.com/company/taxi-nice-cote-dazur",
-    twitter: "@TaxiNice06",
   },
 
   // Configuration des images
@@ -181,9 +177,9 @@ export const seoConfig = {
       alt: "Taxi Nice Côte d'Azur - Chauffeur privé 24/7 - Service premium de transport",
     },
     logo: {
-      url: "/logo.png",
-      width: 200,
-      height: 100,
+      url: "/logo1.png",
+      width: 500,
+      height: 500,
       alt: "Logo Taxi Nice Côte d'Azur",
     },
     services: {
@@ -211,23 +207,17 @@ export const seoConfig = {
   // Configuration des données structurées
   structuredData: {
     business: {
-      name: "Taxi Nice Côte d'Azur",
-      alternateName: "Taxi Nice 06",
+      name: "Taxi Nice 06",
+      alternateName: "Taxi Nice Côte d'Azur",
       description:
         "Chauffeur privé 24/7 à Nice et Côte d'Azur. Transferts Aéroport Nice, Hôtels, VSL, Excursions. Mercedes GLC et Van Premium. Service professionnel et fiable.",
       url: "https://taxi-nice-06.com",
-      logo: "https://taxi-nice-06.com/logo.png",
+      logo: "https://taxi-nice-06.com/logo1.png",
       image: "https://taxi-nice-06.com/bg-image.png",
       openingHours: "Mo-Su 00:00-23:59",
       priceRange: "€€",
       paymentAccepted: ["Cash", "Credit Card", "Bank Transfer"],
       currenciesAccepted: "EUR",
-      aggregateRating: {
-        ratingValue: 5,
-        reviewCount: 21,
-        bestRating: 5,
-        worstRating: 1,
-      },
     },
   },
 
@@ -291,8 +281,6 @@ export function generateMetadata(page, customData = {}) {
       title: mergedData.title,
       description: mergedData.description,
       images: [mergedData.image || seoConfig.images.default.url],
-      site: seoConfig.social.twitter,
-      creator: seoConfig.social.twitter,
     },
     robots: {
       index: true,

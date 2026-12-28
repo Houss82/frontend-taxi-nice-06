@@ -184,18 +184,11 @@ export default async function BlogPostPage({ params }) {
                 image: `https://taxi-nice-06.com${post.image}`,
                 datePublished: post.date,
                 dateModified: post.date,
-                author: {
-                  "@type": "Organization",
-                  name: post.author || "Taxi Nice Côte d'Azur",
-                },
-                publisher: {
-                  "@type": "Organization",
-                  name: "Taxi Nice Côte d'Azur",
-                  logo: {
-                    "@type": "ImageObject",
-                    url: "https://taxi-nice-06.com/logo1.png",
-                  },
-                },
+                author:
+                  post.author && post.author !== "Taxi Nice Côte d'Azur"
+                    ? { "@type": "Organization", name: post.author }
+                    : { "@id": "https://taxi-nice-06.com/#organization" },
+                publisher: { "@id": "https://taxi-nice-06.com/#organization" },
                 description: post.excerpt,
                 articleSection: post.category,
                 keywords: Array.isArray(post.keywords)
@@ -220,37 +213,13 @@ export default async function BlogPostPage({ params }) {
                   "@type": "TaxiService",
                   name: "Transfert Aéroport Nice → Saint-Tropez",
                   description:
-                    "Service de transfert premium entre l'aéroport de Nice et Saint-Tropez avec chauffeur privé professionnel et véhicules Mercedes haut de gamme. Prix fixe garanti dès 280€.",
-                  provider: {
-                    "@type": "Organization",
-                    name: "Taxi Nice Côte d'Azur",
-                    url: "https://taxi-nice-06.com",
-                    telephone: "+33651683687",
-                    address: {
-                      "@type": "PostalAddress",
-                      addressLocality: "Nice",
-                      addressRegion: "Alpes-Maritimes",
-                      addressCountry: "FR",
-                    },
-                  },
+                    "Service de transfert premium entre l'aéroport de Nice et Saint-Tropez avec chauffeur privé professionnel et véhicules Mercedes haut de gamme.",
+                  provider: { "@id": "https://taxi-nice-06.com/#organization" },
                   areaServed: {
                     "@type": "City",
                     name: "Saint-Tropez",
                   },
                   serviceType: "Transport de personnes",
-                  offers: {
-                    "@type": "Offer",
-                    price: "280",
-                    priceCurrency: "EUR",
-                    priceSpecification: {
-                      "@type": "UnitPriceSpecification",
-                      price: "280",
-                      priceCurrency: "EUR",
-                      unitText: "par trajet",
-                    },
-                    availability: "https://schema.org/InStock",
-                    validFrom: "2025-01-01",
-                  },
                 }),
               }}
             />
@@ -271,7 +240,7 @@ export default async function BlogPostPage({ params }) {
                       name: "Combien coûte un transfert Nice → Saint-Tropez ?",
                       acceptedAnswer: {
                         "@type": "Answer",
-                        text: "Le prix est de 280€ à 350€ selon le véhicule choisi : Mercedes Classe E : 280€ (1-3 passagers), Mercedes GLC : 300€ (1-4 passagers), Mercedes Classe V : 350€ (jusqu'à 7 passagers). Le tarif est fixe et garanti, même en cas de bouchons ou de détours.",
+                        text: "Le tarif dépend du véhicule choisi et de la grille publiée sur la page Tarifs. Consultez nos tarifs détaillés pour connaître le prix exact de votre trajet.",
                       },
                     },
                     {
@@ -303,7 +272,7 @@ export default async function BlogPostPage({ params }) {
                       name: "Proposez-vous des véhicules pour groupes vers Saint-Tropez ?",
                       acceptedAnswer: {
                         "@type": "Answer",
-                        text: "Oui ! Nous avons des vans premium (Mercedes Classe V) pouvant accueillir jusqu'à 7 passagers avec bagages. Parfait pour les familles ou groupes d'amis se rendant à Saint-Tropez. Tarif : 350€.",
+                        text: "Oui ! Nous avons des vans premium (Mercedes Classe V) pouvant accueillir jusqu'à 7 passagers avec bagages. Parfait pour les familles ou groupes d'amis se rendant à Saint-Tropez. Le tarif figure sur la page Tarifs.",
                       },
                     },
                     {
@@ -311,7 +280,7 @@ export default async function BlogPostPage({ params }) {
                       name: "Les péages sont-ils inclus dans le prix ?",
                       acceptedAnswer: {
                         "@type": "Answer",
-                        text: "Oui, tous les péages sont inclus dans le tarif fixe. Aucun frais supplémentaire à prévoir. Le prix annoncé est le prix final que vous paierez.",
+                        text: "Oui, tous les péages sont inclus dans le tarif. Aucun frais supplémentaire à prévoir.",
                       },
                     },
                     {
@@ -550,7 +519,7 @@ export default async function BlogPostPage({ params }) {
                       name: "Comment connaître le tarif avant le trajet ?",
                       acceptedAnswer: {
                         "@type": "Answer",
-                        text: "Le prix est indiqué au moment de la réservation, selon le départ, l'arrivée et le véhicule. La page tarifs donne la grille générale. Cet article n'affiche pas de prix par destination.",
+                        text: "Le prix est indiqué au moment de la réservation, selon le départ, l'arrivée et le véhicule. La page tarifs donne la grille générale.",
                       },
                     },
                     {
@@ -578,7 +547,7 @@ export default async function BlogPostPage({ params }) {
             </h2>
             <div className="grid sm:grid-cols-2 gap-4">
               <Link
-                href="/taxi-nice"
+                href="/"
                 className="flex items-center gap-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:from-cyan-100 hover:to-blue-100 border border-cyan-200 hover:border-cyan-300 transition-all duration-300 group"
               >
                 <div className="w-10 h-10 bg-gradient-to-br from-cyan-500 to-blue-500 rounded-lg flex items-center justify-center flex-shrink-0">

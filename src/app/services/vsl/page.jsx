@@ -601,18 +601,7 @@ export default function VSLPage() {
                 availableLanguage: ["fr"],
               },
             },
-            provider: {
-              "@type": "LocalBusiness",
-              name: "Taxi Nice 06",
-              url: "https://taxi-nice-06.com",
-              telephone: "+33651683687",
-              address: {
-                "@type": "PostalAddress",
-                addressLocality: "Nice",
-                addressRegion: "PACA",
-                addressCountry: "FR",
-              },
-            },
+            provider: { "@id": "https://taxi-nice-06.com/#organization" },
           }),
         }}
       />

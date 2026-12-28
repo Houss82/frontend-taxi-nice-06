@@ -45,8 +45,6 @@ export async function generateSEOMetadata() {
 
     twitter: {
       card: "summary_large_image",
-      site: "@TaxiNice06",
-      creator: "@TaxiNice06",
       title: titleBase,
       description,
       images: [new URL("/bg-image.png", baseUrl).toString()],

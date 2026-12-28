@@ -279,21 +279,11 @@ export default function TarifsPage({ searchParams }) {
             "@context": "https://schema.org",
             "@type": "Service",
             name: "Tarifs Taxi Nice",
-            provider: {
-              "@type": "LocalBusiness",
-              name: "Taxi Nice 06",
-              areaServed: {
-                "@type": "City",
-                name: "Nice",
-              },
-            },
+            url: "https://taxi-nice-06.com/tarifs",
+            provider: { "@id": "https://taxi-nice-06.com/#organization" },
             areaServed: {
               "@type": "City",
               name: "Nice",
-            },
-            offers: {
-              "@type": "Offer",
-              priceCurrency: "EUR",
             },
           }),
         }}

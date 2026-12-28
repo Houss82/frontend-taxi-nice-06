@@ -115,12 +115,12 @@ export function generateServiceMetadata(serviceKey, locale = "fr") {
       title: metadata.title,
       description: metadata.description,
       url: `${baseUrl}/services/${serviceKey}`,
-      siteName: "Taxi Nice-06",
+      siteName: "Taxi Nice 06",
       locale: locale === "fr" ? "fr_FR" : "en_US",
       type: "website",
       images: [
         {
-          url: `/services/${serviceKey}-og.jpg`,
+          url: "/bg-image.png",
           width: 1200,
           height: 630,
           alt: metadata.title,
@@ -131,7 +131,7 @@ export function generateServiceMetadata(serviceKey, locale = "fr") {
       card: "summary_large_image",
       title: metadata.title,
       description: metadata.description,
-      images: [`/services/${serviceKey}-og.jpg`],
+      images: ["/bg-image.png"],
     },
     alternates: {
       canonical: `https://taxi-nice-06.com/services/${serviceKey}`,
@@ -177,33 +177,7 @@ export function generateServiceStructuredData(serviceKey, locale = "fr") {
     "@type": "Service",
     name: data.name,
     description: data.description,
-    provider: {
-      "@type": "LocalBusiness",
-      name: "Taxi Nice-06",
-      url: baseUrl,
-      telephone: "+33-4-93-XX-XX-XX",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Nice",
-        addressRegion: "Alpes-Maritimes",
-        addressCountry: "FR",
-      },
-      geo: {
-        "@type": "GeoCoordinates",
-        latitude: 43.7102,
-        longitude: 7.2620,
-      },
-      openingHours: "Mo-Su 00:00-23:59",
-      serviceArea: {
-        "@type": "GeoCircle",
-        geoMidpoint: {
-          "@type": "GeoCoordinates",
-          latitude: 43.7102,
-          longitude: 7.2620,
-        },
-        geoRadius: 50000,
-      },
-    },
+    provider: { "@id": `${baseUrl}/#organization` },
     serviceType: data.serviceType,
     areaServed: {
       "@type": "City",
@@ -212,7 +186,6 @@ export function generateServiceStructuredData(serviceKey, locale = "fr") {
     availableChannel: {
       "@type": "ServiceChannel",
       serviceUrl: `${baseUrl}/services/${serviceKey}`,
-      serviceSmsNumber: "+33-4-93-XX-XX-XX",
     },
   };
 }

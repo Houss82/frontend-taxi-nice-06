@@ -182,18 +182,7 @@ export default function TaxiAeroportSophiaPage() {
     description:
       "Transfert avec chauffeur entre l'aéroport Nice Côte d'Azur et Sophia Antipolis.",
     serviceType: "Transfert aéroport Nice Sophia Antipolis",
-    provider: {
-      "@type": "LocalBusiness",
-      name: "Taxi Nice Côte d'Azur",
-      url: "https://taxi-nice-06.com",
-      telephone: "+33651683687",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Nice",
-        addressRegion: "Provence-Alpes-Côte d'Azur",
-        addressCountry: "FR",
-      },
-    },
+    provider: { "@id": "https://taxi-nice-06.com/#organization" },
     areaServed: [
       { "@type": "Airport", name: "Aéroport Nice Côte d'Azur" },
       { "@type": "Place", name: "Sophia Antipolis" },
@@ -201,17 +190,6 @@ export default function TaxiAeroportSophiaPage() {
       { "@type": "City", name: "Biot" },
       { "@type": "City", name: "Mougins" },
     ],
-  };
-
-  const breadcrumbJson = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: breadcrumbItems.map((item, index) => ({
-      "@type": "ListItem",
-      position: index + 1,
-      name: item.name,
-      item: `https://taxi-nice-06.com${item.url}`,
-    })),
   };
 
   const faqJson = {
@@ -670,10 +648,6 @@ export default function TaxiAeroportSophiaPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(taxiServiceJson) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJson) }}
       />
       <script
         type="application/ld+json"

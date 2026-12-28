@@ -255,6 +255,7 @@ export default function TaxiNiceNumeroPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "LocalBusiness",
+            "@id": "https://taxi-nice-06.com/#organization",
             name: "Taxi Nice 06",
             telephone: "+33651683687",
             areaServed: {

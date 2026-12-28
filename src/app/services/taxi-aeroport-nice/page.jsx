@@ -765,7 +765,7 @@ export default function TransfertsAeroportPage() {
             url: "https://taxi-nice-06.com/services/taxi-aeroport-nice",
             telephone: "+33651683687",
             email: "taxiniceca@gmail.com",
-            logo: "https://taxi-nice-06.com/logo.png",
+            logo: "https://taxi-nice-06.com/logo1.png",
             image: "https://taxi-nice-06.com/aéro-arrivé.jpeg",
             areaServed: [
               "Nice",
