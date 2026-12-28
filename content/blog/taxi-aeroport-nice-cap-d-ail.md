@@ -116,6 +116,7 @@ Via le <a href="/reservation">formulaire de réservation</a> ou au téléphone :
 ## Liens utiles
 
 - [Taxi aéroport Nice](/services/taxi-aeroport-nice)
+- [Taxi à Nice](/) — courses, gare et aéroport
 - [Taxi Monaco](/secteurs/monaco)
 - [Aéroport Nice → Èze](/blog/taxi-aeroport-nice-eze)
 - [Aéroport Nice → Cap Ferrat](/blog/taxi-aeroport-nice-cap-ferrat)

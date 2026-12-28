@@ -53,6 +53,7 @@ En cas de circulation difficile (grève, événement, accès saturés), prévoye
 - [Taxi Caucade](/blog/taxi-caucade-nice) — ouest de Nice, de l’autre côté du Var
 - [Taxi Saint-Isidore](/blog/taxi-saint-isidore-nice) — nord-ouest niçois
 - [Taxi après une panne](/services/taxi-assistance-panne-nice) — passagers vers garage ou domicile
+- [Taxi Nice et Côte d'Azur](/) — accueil des prestations
 - [Réserver](/reservation)
 
 ---

@@ -144,6 +144,8 @@ Indiquez le nombre total de passagers. Un van peut être plus adapté si vous ê
 
 ---
 
+Les courses d'accompagnement et les autres prestations sont regroupées sur [notre page taxi à Nice](/).
+
 <div class="cta-box">
 <strong>Besoin d’un trajet pour un senior à Nice ?</strong><br/>
 Précisez l’accompagnement nécessaire, ou le cadre médical si vous avez une prescription. <a href="/reservation" class="cta-link">Réserver une course →</a> · <a href="/services/vsl" class="cta-link">Voir le taxi conventionné →</a>

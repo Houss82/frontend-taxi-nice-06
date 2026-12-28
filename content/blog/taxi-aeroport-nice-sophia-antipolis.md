@@ -164,6 +164,7 @@ Votre équipe arrive par plusieurs vols pour un séminaire. Nous coordonnons les
 
 - **[Taxi aéroport Nice – Sophia Antipolis](/services/taxi-aeroport-nice-sophia-antipolis)** : présentation et réservation
 - **[Taxi aéroport Nice](/services/taxi-aeroport-nice)** : transferts Terminal 1 & 2
+- **[Taxi Nice 06](/)** : courses en ville, gare et autres destinations
 - **[Guide transfert aéroport](/blog/guide-transfert-aeroport-nice)** : préparation générale du transfert
 - **[Taxi aéroport Nice vers Antibes](/blog/taxi-aeroport-nice-antibes)** : commune voisine
 - **[Taxi groupe / van](/blog/taxi-groupe-nice-van-7-places)** : équipes et séminaires

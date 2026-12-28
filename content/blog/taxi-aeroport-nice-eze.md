@@ -110,6 +110,7 @@ Via la <a href="/reservation">réservation</a> ou au 06 51 68 36 87 : le tarif e
 ## Liens utiles
 
 - [Taxi aéroport Nice](/services/taxi-aeroport-nice)
+- [Taxi Nice Côte d'Azur](/) — courses en ville, gare et réservation
 - [Aéroport Nice → Cap Ferrat](/blog/taxi-aeroport-nice-cap-ferrat)
 - [Aéroport Nice → Cap d’Ail](/blog/taxi-aeroport-nice-cap-d-ail)
 - [Aéroport Nice → Villefranche](/blog/taxi-aeroport-nice-villefranche)

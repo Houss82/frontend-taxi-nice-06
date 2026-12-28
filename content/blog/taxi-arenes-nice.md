@@ -75,6 +75,7 @@ Le quartier voisin côté résidences et zones d’activité : [taxi Saint-Augus
 - [Taxi aéroport Nice](/services/taxi-aeroport-nice) — T1 et T2
 - [Taxi affaires à Nice](/blog/taxi-affaires-nice-professionnels) — déplacements professionnels
 - [Van premium](/services/van-premium) — plusieurs passagers
+- [Taxi à Nice 24h/24](/) — courses en ville et réservation
 - [Réserver](/reservation)
 
 ---

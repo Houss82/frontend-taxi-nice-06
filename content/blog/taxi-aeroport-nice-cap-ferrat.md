@@ -117,6 +117,7 @@ Avec le numéro de vol, le suivi permet d’ajuster l’horaire selon les modali
 ## Liens utiles
 
 - [Taxi aéroport Nice](/services/taxi-aeroport-nice)
+- [Chauffeur à Nice](/) — vue d'ensemble des prestations
 - [Aéroport Nice → Beaulieu](/blog/taxi-aeroport-nice-beaulieu)
 - [Aéroport Nice → Villefranche](/blog/taxi-aeroport-nice-villefranche)
 - [Aéroport Nice → Èze](/blog/taxi-aeroport-nice-eze)

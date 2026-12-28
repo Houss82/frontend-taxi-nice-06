@@ -110,6 +110,7 @@ Oui, selon disponibilité. Précisez le nombre de passagers et de bagages — vo
 ## Liens utiles
 
 - [Taxi aéroport Nice](/services/taxi-aeroport-nice)
+- [Nos prestations à Nice](/) — accueil et réservation
 - [Aéroport Nice → Beaulieu](/blog/taxi-aeroport-nice-beaulieu)
 - [Aéroport Nice → Cap Ferrat](/blog/taxi-aeroport-nice-cap-ferrat)
 - [Aéroport Nice → Cap d’Ail](/blog/taxi-aeroport-nice-cap-d-ail)

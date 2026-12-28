@@ -120,6 +120,7 @@ Lorsque le numéro de vol est communiqué, le suivi permet d’ajuster l’horai
 ## Liens utiles
 
 - [Taxi aéroport Nice](/services/taxi-aeroport-nice) — tous nos transferts aéroport
+- [Service de taxi à Nice](/) — réservation et trajets locaux
 - [Aéroport Nice → Villefranche](/blog/taxi-aeroport-nice-villefranche)
 - [Aéroport Nice → Cap Ferrat](/blog/taxi-aeroport-nice-cap-ferrat)
 - [Aéroport Nice → Èze](/blog/taxi-aeroport-nice-eze)

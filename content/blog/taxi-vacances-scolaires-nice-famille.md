@@ -177,6 +177,8 @@ Oui ✅. Dépose directe à l'entrée du Parc Phoenix. Tarif indicatif : 18-25�
 
 ---
 
+Pour organiser un trajet famille depuis l'aéroport, la gare ou un quartier, voir aussi [taxi famille à Nice](/).
+
 <div class="cta-box">
 <strong>👨‍👩‍👧‍👦 Besoin d'un taxi pour votre famille ?</strong><br/>
 Réservez votre transfert aéroport ou vos déplacements en ville. <a href="/reservation" class="cta-link">Réserver maintenant →</a>

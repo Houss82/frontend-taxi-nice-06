@@ -49,6 +49,7 @@ Le secteur commercial plus proche de Nice nord : [taxi Lingostière](/blog/taxi-
 - [Taxi aéroport Nice](/services/taxi-aeroport-nice)
 - [Taxi conventionné / CPAM](/services/vsl) — uniquement si votre situation le permet
 - [Zones d’activité](/blog/zones-activite-economique-nice-2025)
+- [Service taxi depuis Nice](/) — vue d'ensemble des prestations
 - [Réserver](/reservation)
 
 ---

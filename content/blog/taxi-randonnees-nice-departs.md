@@ -190,6 +190,8 @@ Le tarif est de **90-120€** en Mercedes GLC et **120-160€** en Van. Trajet d
 
 ---
 
+Pour une vue d'ensemble des courses et réservations, consultez notre [page taxi à Nice](/).
+
 <div class="cta-box">
 <strong>🚖 Besoin d'un taxi pour votre randonnée ?</strong><br/>
 Réservez votre dépose au point de départ dès maintenant. <a href="/reservation" class="cta-link">Réserver maintenant →</a>

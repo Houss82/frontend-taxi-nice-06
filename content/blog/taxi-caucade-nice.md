@@ -77,6 +77,7 @@ Ces ordres de grandeur ne sont pas des engagements. Le prix de la course est ann
 - [Taxi aéroport Nice](/services/taxi-aeroport-nice) — Terminal 1 et 2
 - [Taxi Magnan](/blog/taxi-magnan-madeleine) — quartier voisin
 - [Taxi Saint-Augustin](/blog/taxi-saint-augustin-nice) — plus près des zones d’activité
+- [Taxi Nice ouest](/) — réservation et trajets locaux
 - [Réserver](/reservation) — indiquer l’adresse à Caucade
 
 ---
