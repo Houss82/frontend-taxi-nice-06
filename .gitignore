@@ -28,6 +28,10 @@
 .phase1-work/
 **/.phase1-work/
 
+# état de travail Phase 2 — ne pas versionner
+.phase2-work/
+**/.phase2-work/
+
 # debug
 npm-debug.log*
 yarn-debug.log*
