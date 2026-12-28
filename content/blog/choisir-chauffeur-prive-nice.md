@@ -2,7 +2,7 @@
 title: "Comment Choisir son Chauffeur Privé à Nice ? Le Guide Complet 2025"
 date: "2025-10-20"
 excerpt: "Tous nos conseils pour sélectionner le meilleur service de chauffeur privé à Nice. Critères de qualité, tarifs, et pièges à éviter."
-image: "/musée copie.jpeg"
+image: "/taxi-nice-musée-chagall-cimiez.jpeg"
 category: "Transferts Aéroport"
 author: "Taxi Nice Côte d'Azur"
 language: "fr"
@@ -226,7 +226,7 @@ Un bon service affiche :
 <div class="highlight-box">
 <strong>🏆 Excellence du service :</strong>
 
-- 🏆 **5/5 sur Google** (127 avis)
+- 🏆 **{{GOOGLE_REVIEWS.rating}}/5 sur Google** ({{GOOGLE_REVIEWS.count}} {{GOOGLE_REVIEWS.label}})
 - 👨‍✈️ **Chauffeurs expérimentés** (10+ ans)
 - 🚗 **Flotte premium** Mercedes récents
 - 📱 **Disponibilité 24/7** toute l'année
