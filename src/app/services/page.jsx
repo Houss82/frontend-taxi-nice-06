@@ -136,7 +136,7 @@ export default function ServicesPage() {
     },
     {
       id: 5,
-      image: "/foret-glc.jpeg",
+      image: "/taxi-randonne-foret-glc.jpeg",
       title: "Excursions & Découvertes",
       description:
         "Explorez la Côte d'Azur avec nos excursions personnalisées : Monaco, Cannes, Saint-Tropez",

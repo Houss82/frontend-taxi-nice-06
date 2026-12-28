@@ -13,7 +13,7 @@ published: true
 
 **Carros** et **Carros-Le-Broc** regroupent une zone d’activités dans la vallée du Var. Salariés en horaires décalés, visiteurs d’entreprises et habitants des collines rejoignent Nice ou l’aéroport alors que les bus sont peu pratiques très tôt ou très tard.
 
-Cet article ne couvre pas Lingostière ni Saint-Isidore, qui sont sur la commune de Nice. Pour le contexte des zones d’emploi : [zones d’activité autour de Nice](/blog/zones-activite-economique-nice-2025).
+Lingostière et Saint-Isidore, situés à proximité, font partie de la commune de Nice. Pour le contexte des zones d’emploi : [zones d’activité autour de Nice](/blog/zones-activite-economique-nice-2025).
 
 <div class="kpi-strip">
   <span class="badge success">🏭 Carros / Le Broc</span>
@@ -38,7 +38,7 @@ Trajets demandés souvent :
 <strong>Poste de nuit ou prise à 5 h :</strong> réservez la veille, avec l’adresse exacte du site. La disponibilité au dernier moment n’est pas garantie.
 </div>
 
-Une petite équipe vers l’aéroport ou Nice peut voyager ensemble si le véhicule convient. Indiquez le nombre de personnes et les sacs : [van premium](/services/van-premium). Le prix est confirmé à la [réservation](/reservation), pas dans cet article. Grille : [tarifs](/tarifs).
+Une petite équipe vers l’aéroport ou Nice peut voyager ensemble si le véhicule convient. Indiquez le nombre de personnes et les sacs : [van premium](/services/van-premium). Le prix est confirmé à la [réservation](/reservation). Grille : [tarifs](/tarifs).
 
 Le secteur commercial plus proche de Nice nord : [taxi Lingostière](/blog/taxi-lingostiere-nice).
 

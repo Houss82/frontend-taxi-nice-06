@@ -439,7 +439,7 @@ Pour continuer votre découverte de nos services de transport médical et conven
 
 - 👉 [Transport Médical Nice – Guide Complet](/blog/transport-medical-nice) – VSL, taxi conventionné, prise en charge
 - 👉 [Réservation transport médical](/reservation) – Réservez votre trajet en ligne
-- 👉 [Taxi Conventionné Nice](/services/taxi-conventionne) – Service dédié aux trajets médicaux
+- 👉 [Taxi Conventionné Nice](/services/vsl) – Service dédié aux trajets médicaux
 - 👉 [Nos tarifs](/tarifs) – Consultez nos prix pour transports médicaux
 - 👉 [Taxi Hôpital Pasteur 2 Nice](/secteurs/nice-hopital-pasteur-2) – Accès et prise en charge médicale
 - 👉 [Contact](/contact) – Besoin d'informations sur votre transport médical ?

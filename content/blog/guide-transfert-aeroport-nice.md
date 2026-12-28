@@ -178,7 +178,7 @@ Découvrez également nos autres services :
 
 📞 **06 51 68 36 87** (24h/24)  
 ✉️ **taxiniceca@gmail.com**  
-🌐 **[Taxi à Nice — accueil du service](/)**
+🌐 **[Taxi à Nice](/)**
 
 <div class="cta">
 <a class="cta-button" href="/reservation">📲 Réserver maintenant</a>

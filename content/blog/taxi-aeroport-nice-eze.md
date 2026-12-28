@@ -73,7 +73,7 @@ Office de tourisme : [eze-tourisme.com](https://www.eze-tourisme.com/).
 
 ## Accueil aéroport et bagages
 
-Terminal 1 ou 2, panneau et suivi de vol selon réservation. Avec valises, le taxi évite les correspondances bus vers le village. Groupe : [van](/services/van-premium) selon disponibilité. Hub commercial : [transferts aéroport Nice](/services/taxi-aeroport-nice).
+Terminal 1 ou 2, panneau et suivi de vol selon réservation. Avec valises, le taxi évite les correspondances bus vers le village. Groupe : [van](/services/van-premium) selon disponibilité. Réservation : [transferts aéroport Nice](/services/taxi-aeroport-nice).
 
 ---
 

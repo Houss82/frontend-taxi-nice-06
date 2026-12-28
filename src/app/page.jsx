@@ -245,9 +245,9 @@ export default function Page() {
             <div className="text-center mb-12 relative">
               {/* Badge */}
               <div className="absolute -top-8 left-1/2 transform -translate-x-1/2 mt-12 sm:mt-0">
-                <div className="inline-flex items-center gap-2 px-4 py-2 bg-blue-100 text-blue-800 rounded-full text-sm font-medium shadow-lg border border-blue-200 animate-pulse">
+                <div className="inline-flex items-center gap-2 px-4 py-2 bg-blue-100 text-blue-800 rounded-full text-sm font-medium shadow-lg border border-blue-200 animate-pulse whitespace-nowrap">
                   <span className="w-2 h-2 bg-blue-500 rounded-full animate-ping"></span>
-                  Service de taxi à Nice depuis 2008
+                  Entreprise immatriculée en 2016
                 </div>
               </div>
 
@@ -273,11 +273,11 @@ export default function Page() {
                 <div className="bg-gradient-to-br from-blue-50 to-blue-100/50 rounded-2xl p-6 border border-blue-200">
                   <div className="flex items-center gap-3 mb-4">
                     <div className="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center">
-                      <span className="text-white text-xl font-bold">10</span>
+                      <span className="text-white text-xl font-bold">✓</span>
                     </div>
                     <div>
                       <p className="text-sm font-semibold text-blue-900">
-                        Années d&apos;expérience
+                        Entreprise immatriculée en 2016
                       </p>
                       <p className="text-xs text-blue-700">
                         Service certifié et fiable

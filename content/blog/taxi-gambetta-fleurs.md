@@ -282,7 +282,7 @@ Vous arrivez en train à la gare de Nice-Ville et votre destination se trouve da
 Pour en savoir plus sur nos services de taxi à Nice :
 
 - ***[Choisir un taxi à Nice : guide pratique (bus, tram, critères)](/blog/taxi-nice-guide-complet-2025)** : article comparatif
-- **[Taxi centre-ville Nice](/)** : infos et réservation sur l’accueil
+- **[Taxi centre-ville Nice](/)** : infos et réservation
 - **[Réservation en ligne](/reservation)** : Réservez votre taxi dans ces quartiers en quelques clics
 
 ---

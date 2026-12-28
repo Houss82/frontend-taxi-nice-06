@@ -11,7 +11,7 @@ language: "fr"
 published: true
 ---
 
-**Saint-Jean-Cap-Ferrat** (Cap Ferrat) est une presqu’île à l’est de Nice, accessible depuis l’aéroport en environ **25 à 35 minutes** selon le trafic (de l’ordre de **15 km** via Beaulieu-sur-Mer). Routes plus étroites qu’en centre-ville, adresses parfois discrètes : le taxi évite de chercher une place ou un accès sur place. Pour réserver, la page pilier reste [taxi aéroport Nice](/services/taxi-aeroport-nice).
+**Saint-Jean-Cap-Ferrat** (Cap Ferrat) est une presqu’île à l’est de Nice, accessible depuis l’aéroport en environ **25 à 35 minutes** selon le trafic (de l’ordre de **15 km** via Beaulieu-sur-Mer). Routes plus étroites qu’en centre-ville, adresses parfois discrètes : le taxi évite de chercher une place ou un accès sur place. Pour réserver, consultez notre service [taxi aéroport Nice](/services/taxi-aeroport-nice).
 
 <div class="kpi-strip">
   <span class="badge success">⏱ 25–35 min en moyenne</span>
@@ -86,7 +86,7 @@ Terminal 1 ou 2, panneau nominatif et suivi de vol selon réservation. Pour plus
 
 ## Tarif
 
-Pas de grille forfaitaire figée dans cet article. Le prix est **confirmé avant le départ** sur [réservation](/reservation) ; repères sur [tarifs](/tarifs).
+Le prix est **confirmé avant le départ** sur [réservation](/reservation) ; repères sur [tarifs](/tarifs).
 
 ---
 

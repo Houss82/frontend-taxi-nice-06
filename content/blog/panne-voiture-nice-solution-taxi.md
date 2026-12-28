@@ -11,7 +11,7 @@ language: "fr"
 published: true
 ---
 
-Panne ou accident à Nice : comment rentrer chez soi ou poursuivre son trajet ? Une immobilisation sur la Promenade, dans un parking, après une collision ou sur l’A8 change immédiatement les priorités : sécurité des personnes, signalisation du véhicule, puis organisation du retour. Ce guide répond à l’intention « panne voiture Nice que faire » — et aux situations d’accident — du point de vue des passagers. Il ne remplace pas les consignes des services de secours, ni le contrat d’assistance automobile.
+Panne ou accident à Nice : comment rentrer chez soi ou poursuivre son trajet ? Une immobilisation sur la Promenade, dans un parking, après une collision ou sur l’A8 change immédiatement les priorités : sécurité des personnes, signalisation du véhicule, puis organisation du retour. Ce guide explique que faire en cas de panne de voiture ou d’accident à Nice, du point de vue des passagers. Il ne remplace pas les consignes des services de secours, ni le contrat d’assistance automobile.
 
 Taxi Nice 06 intervient **uniquement pour le transport des personnes**, de leurs bagages et effets personnels autorisés, **après leur mise en sécurité**. **Nous ne réalisons ni dépannage mécanique ni remorquage.**
 

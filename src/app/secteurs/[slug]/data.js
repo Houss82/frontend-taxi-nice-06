@@ -1488,7 +1488,7 @@ export const sectorData = {
     ],
     localBusiness: {
       name: "Menton - Taxi Nice 06",
-      image: "https://taxi-nice-06.com/taxi-menton.png",
+      image: "https://taxi-nice-06.com/taxi-nice-Menton.png",
       telephone: "06 51 68 36 87",
       locality: "Menton",
       region: "Provence-Alpes-Côte d'Azur",

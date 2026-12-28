@@ -2,7 +2,7 @@
 title: "Comment Réserver un Taxi à Nice : Guide Pratique 2026"
 date: "2026-03-26"
 updatedAt: "2026-10-20"
-excerpt: "Organiser une réservation de taxi à Nice : infos à fournir, délais utiles selon aéroport, gare ou soirée, téléphone ou formulaire. Sans refaire l’offre commerciale du site."
+excerpt: "Organiser une réservation de taxi à Nice : infos à fournir, délais utiles selon aéroport, gare ou soirée, téléphone ou formulaire."
 image: "/taxi-nice-palais-exposition.jpeg"
 category: "Guide Pratique"
 author: "Taxi Nice Côte d'Azur"
@@ -10,7 +10,7 @@ language: "fr"
 published: true
 ---
 
-**Réserver un taxi à Nice** se joue surtout sur la précision des informations et le bon délai selon le type de trajet. Ce guide se limite au **« comment faire »** : quoi indiquer, quand anticiper, quelles erreurs éviter. Pour découvrir l’offre globale (flotte, destinations), l’[accueil du site](/) suffit ; pour lancer la course, utilisez la [page réservation](/reservation).
+**Réserver un taxi à Nice** se joue surtout sur la précision des informations et le bon délai selon le type de trajet. Ce guide explique **comment faire** : quoi indiquer, quand anticiper, quelles erreurs éviter. Pour découvrir nos véhicules et destinations, consultez notre [page d’accueil](/) ; pour réserver votre course, utilisez la [page réservation](/reservation).
 
 <div class="kpi-strip">
   <span class="badge success">📱 Formulaire en ligne</span>
@@ -171,7 +171,7 @@ Vous recevez une confirmation (SMS ou e-mail selon le canal). Pour l’aéroport
 
 <details class="faq">
 <summary><strong>6. Taxi réservé vs application VTC : quelle différence ici ?</strong></summary>
-Ce guide concerne la réservation d’un **taxi** avec prix de course annoncé. Les applications VTC ont leurs propres règles tarifaires (parfois variables). Pour la grille de nos trajets, voir [/tarifs](/tarifs).
+Ce guide concerne la réservation d’un **taxi** avec prix de course annoncé. Les applications VTC ont leurs propres règles tarifaires (parfois variables). Pour la grille de nos trajets, voir nos [tarifs](/tarifs).
 </details>
 
 ---

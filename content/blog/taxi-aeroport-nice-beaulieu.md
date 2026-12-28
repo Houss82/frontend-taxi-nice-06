@@ -11,7 +11,7 @@ language: "fr"
 published: true
 ---
 
-**Beaulieu-sur-Mer** se trouve à environ **12 km** de l’aéroport Nice Côte d’Azur, sur la Basse Corniche, entre Villefranche-sur-Mer et l’entrée de la presqu’île du Cap Ferrat. Cet article détaille le trajet, les points de dépose utiles et les précautions de timing. Pour réserver le transfert et comparer les destinations aéroport, utilisez la page commerciale [taxi aéroport Nice](/services/taxi-aeroport-nice).
+**Beaulieu-sur-Mer** se trouve à environ **12 km** de l’aéroport Nice Côte d’Azur, sur la Basse Corniche, entre Villefranche-sur-Mer et l’entrée de la presqu’île du Cap Ferrat. Cet article détaille le trajet, les points de dépose utiles et les précautions de timing. Pour réserver le transfert et comparer les destinations aéroport, consultez notre service [taxi aéroport Nice](/services/taxi-aeroport-nice).
 
 <div class="kpi-strip">
   <span class="badge success">⏱ 20–30 min en moyenne</span>
@@ -83,7 +83,7 @@ Pour préparer la visite, l’[Office de tourisme de Beaulieu-sur-Mer](https://w
 
 Sur réservation, le chauffeur peut vous attendre au **Terminal 1 ou 2** avec panneau nominatif, selon les modalités confirmées. Le **suivi de vol** permet d’ajuster l’horaire en cas de retard. Précisez le numéro de vol, le terminal et le nombre de bagages.
 
-Le hub de réservation reste la [page taxi aéroport Nice](/services/taxi-aeroport-nice). Pour un groupe avec plusieurs valises, un [van](/services/van-premium) peut être proposé selon disponibilité.
+Vous pouvez réserver depuis la [page taxi aéroport Nice](/services/taxi-aeroport-nice). Pour un groupe avec plusieurs valises, un [van](/services/van-premium) peut être proposé selon disponibilité.
 
 ---
 
@@ -119,7 +119,7 @@ Lorsque le numéro de vol est communiqué, le suivi permet d’ajuster l’horai
 
 ## Liens utiles
 
-- [Taxi aéroport Nice](/services/taxi-aeroport-nice) — hub des transferts
+- [Taxi aéroport Nice](/services/taxi-aeroport-nice) — tous nos transferts aéroport
 - [Aéroport Nice → Villefranche](/blog/taxi-aeroport-nice-villefranche)
 - [Aéroport Nice → Cap Ferrat](/blog/taxi-aeroport-nice-cap-ferrat)
 - [Aéroport Nice → Èze](/blog/taxi-aeroport-nice-eze)

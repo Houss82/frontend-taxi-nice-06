@@ -148,7 +148,7 @@ export default function ExcursionsDecouvertesPage() {
 
               <div className="relative">
                 <Image
-                  src="/foret-glc.jpeg"
+                  src="/taxi-randonne-foret-glc.jpeg"
                   alt="Excursions Côte d'Azur personnalisées"
                   width={600}
                   height={400}

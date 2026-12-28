@@ -79,13 +79,13 @@ Infos pratiques : [site de Cap d’Ail](https://www.cap-dail.fr/).
 
 ## Accueil aéroport
 
-Sur réservation : Terminal 1 ou 2, panneau nominatif et suivi de vol selon modalités confirmées. Groupes et bagages : [van](/services/van-premium) si disponible. Hub : [taxi aéroport Nice](/services/taxi-aeroport-nice).
+Sur réservation : Terminal 1 ou 2, panneau nominatif et suivi de vol selon modalités confirmées. Groupes et bagages : [van](/services/van-premium) si disponible. Réservation : [taxi aéroport Nice](/services/taxi-aeroport-nice).
 
 ---
 
 ## Tarif
 
-Le prix dépend du trajet exact, de l’horaire et du véhicule. Il est **annoncé avant le départ** via [réservation](/reservation). Voir aussi [tarifs](/tarifs). Aucun forfait inventé dans cet article.
+Le prix dépend du trajet exact, de l’horaire et du véhicule. Il est **annoncé avant le départ** via [réservation](/reservation). Voir aussi [tarifs](/tarifs).
 
 ---
 

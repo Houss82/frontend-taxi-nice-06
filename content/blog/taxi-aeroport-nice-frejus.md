@@ -294,7 +294,7 @@ Pour un trajet longue distance vers Fréjus, plusieurs facteurs font la différe
   </tbody>
 </table>
 
-Avec nous, **pas de surprise**, le tarif est connu à l'avance et votre confort est garanti pour ce trajet de 65 km. Pour en savoir plus sur [notre service de transport à Nice](https://taxi-nice-06.com/taxi-nice) et découvrir tous nos prestations, visitez notre site web.
+Avec nous, **pas de surprise**, le tarif est connu à l'avance et votre confort est garanti pour ce trajet de 65 km. Pour en savoir plus sur [notre service de transport à Nice](/) et découvrir tous nos prestations, visitez notre site web.
 
 ---
 

@@ -314,7 +314,7 @@ Pour en savoir plus sur nos services de taxi à Nice :
 - **[Transport médical à Nice](/blog/transport-medical-nice)** : Guide complet sur les trajets médicaux
 - **[Taxi conventionné à Nice](/services/vsl)** : réserver un transport médical conventionné
 - **[Centres médicaux Nice 2025](/blog/centres-medicaux-specialistes-nice-2025)** : Guide des établissements de santé
-- **[Taxi hôpitaux & CHU Pasteur](/)** : service depuis l’accueil
+- **[Taxi hôpitaux & CHU Pasteur](/)** : nos services
 - **[Taxi Hôpital Pasteur 2 Nice : RDV & Urgences](/secteurs/nice-hopital-pasteur-2)** – Transport médical vers le CHU Pasteur 2
 - **[Réservation en ligne](/reservation)** : Réservez votre taxi dans ces quartiers en quelques clics
 

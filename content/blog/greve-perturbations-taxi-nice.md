@@ -10,7 +10,7 @@ author: "Taxi Nice Côte d'Azur"
 language: "fr"
 ---
 
-À Nice, un jour de grève des bus et du tram, un embouteillage sur la Promenade, un événement (Festival de Cannes, Grand Prix de Monaco) ou un orage peuvent allonger le trajet vers l’aéroport ou la gare. Cet article explique comment **organiser la course** : marge, informations à donner, pages où réserver. Il ne remplace pas la page [taxi aéroport Nice](/services/taxi-aeroport-nice) ni l’accueil [taxi Nice](/).
+À Nice, un jour de grève des bus et du tram, un embouteillage sur la Promenade, un événement (Festival de Cannes, Grand Prix de Monaco) ou un orage peuvent allonger le trajet vers l’aéroport ou la gare. Cet article explique comment **organiser la course** : marge, informations à donner et réservation. Pour réserver, consultez nos services [taxi aéroport Nice](/services/taxi-aeroport-nice) et [taxi Nice](/).
 
 Une réservation anticipée et une marge horaire réduisent le risque d’arriver trop juste. Elles ne garantissent pas une heure d’arrivée au kilomètre près : la circulation du jour reste décisive.
 
@@ -96,7 +96,7 @@ Selon la situation, le chauffeur peut proposer la voie rapide, la Basse Corniche
 - **Berline** : course classique, 1 à 3 passagers selon les bagages — voir la [flotte](/services/flotte-recente)
 - **[Van premium](/services/van-premium)** : à envisager pour un groupe ou beaucoup de bagages
 
-Le prix n’est pas figé dans cet article. Il est confirmé à la réservation. Repères : [tarifs taxi Nice](/tarifs).
+Le prix est confirmé à la réservation. Repères : [tarifs taxi Nice](/tarifs).
 
 **Conseil** : En cas de doute, choisissez le **Van Premium** pour plus d'espace et de confort, surtout avec des bagages volumineux ou en cas de trafic dense.
 
@@ -142,7 +142,7 @@ Le prix n’est pas figé dans cet article. Il est confirmé à la réservation.
 
 **Tarif fixe indicatif** (selon véhicule) : consultez nos [tarifs détaillés](/tarifs) pour connaître le prix exact de votre trajet.
 
-💡 **Déplacements dans Nice ?** Les courses locales passent par [Taxi Nice centre-ville](/secteurs/nice-centre-ville). L’accueil du service est sur la [page taxi Nice](/).
+💡 **Déplacements dans Nice ?** Les courses locales passent par [Taxi Nice centre-ville](/secteurs/nice-centre-ville). Retrouvez tous nos services sur la [page taxi Nice](/).
 
 ### Trajets depuis l'aéroport Nice Côte d'Azur
 
@@ -155,15 +155,15 @@ Les montants ne sont pas listés ici. Consultez les [tarifs](/tarifs) et la page
 
 ---
 
-## 🔗 Liens internes utiles (maillage SEO)
+## 🔗 Liens utiles
 
 Pour approfondir vos connaissances sur nos services :
 
-- **Service principal** : <a href="/">Taxi à Nice 24h/24 — accueil</a> - Page principale avec tous nos services
+- **Service principal** : <a href="/">Taxi à Nice 24h/24</a> - Tous nos services
 - **Taxi Nice Gare** : <a href="/secteurs/nice-gare">Taxi Gare Nice — réservation</a> - Courses depuis Nice-Ville, Riquier et Saint-Augustin
 - **Guide gare Nice-Ville** : <a href="/blog/taxi-nice-gare-sncf">Sorties, accès et prise en charge</a> - Informations pratiques sur place
 - **Taxi Nice Centre-Ville** : <a href="/secteurs/nice-centre-ville">Courses locales dans le centre-ville de Nice</a> - Déplacements dans Nice centre et Promenade des Anglais
-- **Accueil site** : <a href="/">Vue d’ensemble taxi & transferts Nice</a> - Puis pages secteurs et services
+- **Présentation** : <a href="/">Vue d’ensemble taxi & transferts Nice</a> - Nos secteurs et services
 - **Transferts Aéroport** : <a href="/services/taxi-aeroport-nice">Guide complet des transferts aéroport Nice</a>
 - **Monaco** : <a href="/secteurs/monaco">Taxi vers Monaco : tarifs et conseils</a>
 - **Cannes** : <a href="/secteurs/cannes">Transfert Nice-Cannes : votre guide pratique</a>
@@ -220,7 +220,7 @@ Aucun pourcentage de ponctualité n’est affiché ici : il dépend du trafic, d
 
 ---
 
-## 🔗 Liens externes utiles (sources officielles)
+## 🔗 Sources officielles
 
 Pour suivre l'actualité des perturbations et du trafic :
 
@@ -233,7 +233,7 @@ Pour suivre l'actualité des perturbations et du trafic :
 
 <details class="faq">
 <summary><strong>1. Puis-je ajuster l'horaire si la grève est confirmée ?</strong></summary>
-Contactez-nous dès que la grève est confirmée. Nous regardons avec vous un horaire plus large par rapport au vol. Les conditions d’un changement dépendent de la réservation déjà prise : elles vous sont indiquées au moment de l’appel, sans engagement écrit dans cet article.
+Contactez-nous dès que la grève est confirmée. Nous regardons avec vous un horaire plus large par rapport au vol. Les conditions d’un changement dépendent de la réservation déjà prise : elles vous sont indiquées au moment de l’appel.
 </details>
 
 <details class="faq">

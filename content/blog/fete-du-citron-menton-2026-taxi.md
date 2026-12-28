@@ -140,7 +140,7 @@ Oui ✅. Le tarif communiqué inclut les péages de l'A8. Aucune surprise au mom
 
 ---
 
-Depuis Nice, tout le **[service taxi depuis l’accueil**](/) est regroupé sur la page principale du site.
+Depuis Nice, retrouvez l’ensemble de notre **[service taxi](/)** sur notre page d’accueil.
 
 <div class="cta-box">
 <strong>🍋 Prêt pour la Fête du Citron ?</strong><br/>

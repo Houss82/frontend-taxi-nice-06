@@ -79,7 +79,7 @@ Pour un groupe (famille, croisiéristes avec bagages), un [van](/services/van-pr
 
 ## Tarif
 
-Le montant dépend de l’horaire, du véhicule et du point exact (Darse, hôtel, gare). Il est **confirmé avant le départ** via la [réservation](/reservation). Aucun prix forfaitaire inventé ici — voir aussi la [grille tarifs](/tarifs).
+Le montant dépend de l’horaire, du véhicule et du point exact (Darse, hôtel, gare). Il est **confirmé avant le départ** via la [réservation](/reservation). Voir aussi la [grille tarifs](/tarifs).
 
 ---
 

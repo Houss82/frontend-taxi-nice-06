@@ -2,7 +2,7 @@
 title: "Taxi Caucade Nice : Ouest niçois, Aéroport & Promenade"
 date: "2026-09-29"
 updatedAt: "2026-10-21"
-excerpt: "Prise en charge à Caucade, ouest de Nice : aéroport, Promenade des Anglais et gare. Ce qu’il faut indiquer à la réservation, sans confondre avec Magnan ou Saint-Augustin."
+excerpt: "Prise en charge à Caucade, ouest de Nice : aéroport, Promenade des Anglais et gare. Ce qu’il faut indiquer à la réservation."
 image: "/images/blog/taxi-caucade-nice.webp"
 imageAlt: "Berline noire dans une rue de l’ouest de Nice, entre immeubles à volets et arbres."
 category: "Taxi"
@@ -13,7 +13,7 @@ published: true
 
 **Caucade** se trouve à l’ouest de Nice, entre Magnan / La Madeleine et les axes qui mènent vers l’aéroport. Une course depuis ce quartier évite souvent un enchaînement bus puis tram, surtout avec des bagages ou un départ tôt.
 
-Cet article ne remplace pas la page [taxi aéroport Nice](/services/taxi-aeroport-nice) : il décrit une **prise en charge à Caucade**. Magnan, Fabron et Saint-Augustin ont leurs propres guides.
+Ce guide décrit une **prise en charge à Caucade**. Pour vos transferts aéroport, consultez notre service [taxi aéroport Nice](/services/taxi-aeroport-nice).
 
 <div class="kpi-strip">
   <span class="badge success">🚗 Caucade</span>

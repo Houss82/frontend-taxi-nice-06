@@ -397,7 +397,7 @@ Les transformations urbaines apportent aussi des défis à surmonter :
 
 Pour aller plus loin dans votre découverte de Nice et de ses transformations :
 
-- 👉 [Taxi Nice 24/7](/taxi-nice) – Service complet pour tous vos déplacements dans Nice
+- 👉 [Taxi Nice 24/7](/) – Service complet pour tous vos déplacements dans Nice
 - 👉 [Nos secteurs desservis](/secteurs) – Guide des zones couvertes à Nice et alentours
 - 👉 [Transferts Aéroport Nice](/services/taxi-aeroport-nice) – Service premium depuis l'aéroport
 - 👉 [Blog Vie Locale & Entreprises](/blog) – Tous nos articles sur Nice et la région
@@ -458,7 +458,7 @@ Les transformations urbaines de Nice créent de nouvelles opportunités mais aus
 - **Ponctualité garantie** : Arrivée à l'heure pour vos rendez-vous importants
 - **Service premium** : Véhicules Mercedes récents, confort et sécurité
 
-Besoin d’une vue globale ? **[Taxi Nice centre & mobilité](/)** sur l’accueil du site.
+Besoin d’une vue d’ensemble ? Consultez notre service **[Taxi Nice centre & mobilité](/)**.
 
 👉 [Réservez votre taxi pour naviguer facilement dans la Nice qui change](/reservation)
 

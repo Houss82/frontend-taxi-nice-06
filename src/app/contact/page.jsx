@@ -110,7 +110,7 @@ export default function ContactPage() {
     {
       icon: MapPin,
       title: "Adresse",
-      value: "Nice, Côte d'Azur",
+      value: "10 rue Blacas, 06000 Nice",
       description: "Service sur toute la région",
       color: "from-purple-500 to-purple-700",
       link: "https://maps.app.goo.gl/UzPCMHMeFYZaeZNH8",
@@ -671,31 +671,12 @@ export default function ContactPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
-            "@type": "LocalBusiness",
-            name: "Taxi Nice 06",
-            telephone: "+33651683687",
-            email: "contact@taxi-nice-06.com",
-            areaServed: {
-              "@type": "City",
-              name: "Nice",
-            },
-            url: "https://taxi-nice-06.com",
-            openingHoursSpecification: [
-              {
-                "@type": "OpeningHoursSpecification",
-                dayOfWeek: [
-                  "Monday",
-                  "Tuesday",
-                  "Wednesday",
-                  "Thursday",
-                  "Friday",
-                  "Saturday",
-                  "Sunday",
-                ],
-                opens: "00:00",
-                closes: "23:59",
-              },
-            ],
+            "@type": "ContactPage",
+            "@id": "https://taxi-nice-06.com/contact#webpage",
+            url: "https://taxi-nice-06.com/contact",
+            isPartOf: { "@id": "https://taxi-nice-06.com/#website" },
+            about: { "@id": "https://taxi-nice-06.com/#organization" },
+            mainEntity: { "@id": "https://taxi-nice-06.com/#organization" },
           }),
         }}
       />

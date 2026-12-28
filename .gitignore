@@ -24,6 +24,10 @@
 .DS_Store
 *.pem
 
+# sauvegarde locale Phase 1 — ne pas versionner
+.phase1-work/
+**/.phase1-work/
+
 # debug
 npm-debug.log*
 yarn-debug.log*

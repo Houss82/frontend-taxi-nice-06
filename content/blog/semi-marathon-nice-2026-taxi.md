@@ -138,7 +138,7 @@ Oui ✅. Les accompagnants peuvent réserver un taxi pour se rendre à la zone d
 
 ---
 
-Besoin d’un **[taxi à Nice disponible 24h/24](/)** pour l’événement ou vos trajets habituels ? L’accueil centralise réservation et infos.
+Besoin d’un **[taxi à Nice disponible 24h/24](/)** pour l’événement ou vos trajets habituels ? Retrouvez la réservation et les informations sur notre page d’accueil.
 
 <div class="cta-box">
 <strong>🏃 Prêt pour le Semi-Marathon ?</strong><br/>

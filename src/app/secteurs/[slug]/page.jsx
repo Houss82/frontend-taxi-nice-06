@@ -10,6 +10,41 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { sectorData, sectorSlugs } from "./data";
 
+const MARKDOWN_LINK_RE = /\[([^\]\n]+)\]\((\/[^\s)]+)\)/g;
+const MARKDOWN_BOLD_RE = /\*\*([^*\n]+?)\*\*/g;
+
+const stripMarkdownLinks = (text) =>
+  text.replace(MARKDOWN_LINK_RE, "$1").replace(MARKDOWN_BOLD_RE, "$1");
+
+function renderMarkdownLinks(text) {
+  const tokens = [];
+  const pattern = /(\*\*([^*\n]+?)\*\*)|(\[([^\]\n]+)\]\((\/[^\s)]+)\))/g;
+  let last = 0;
+  let key = 0;
+  for (const match of text.matchAll(pattern)) {
+    if (match.index > last) tokens.push(text.slice(last, match.index));
+    if (match[2]) {
+      tokens.push(
+        <strong key={`b-${key++}`}>{match[2]}</strong>
+      );
+    } else {
+      tokens.push(
+        <Link
+          key={`a-${key++}`}
+          href={match[5]}
+          className="text-primary font-semibold hover:text-primary/80 transition-colors underline"
+        >
+          {match[4]}
+        </Link>
+      );
+    }
+    last = match.index + match[0].length;
+  }
+  if (!tokens.length) return text;
+  if (last < text.length) tokens.push(text.slice(last));
+  return tokens;
+}
+
 export async function generateStaticParams() {
   return sectorSlugs.map((slug) => ({ slug }));
 }
@@ -59,7 +94,7 @@ export async function generateMetadata({ params }) {
       ? "Taxi au Port Lympia à Nice : arrivée, départ, bagages, correspondance aéroport ou gare, hôtels et groupes. Réservation 24/7."
       : data.slug === "centre-lacassagne-nice"
         ? "Réservez un taxi pour le Centre Antoine Lacassagne à Nice. Prise en charge depuis votre domicile, un hôtel, la gare ou l'aéroport. Aller-retour sur demande."
-        : data.introduction[0]?.slice(0, 155) ??
+        : stripMarkdownLinks(data.introduction[0] ?? "").slice(0, 155) ||
           `Taxi Nice 06 - Chauffeur privé ${data.cityName}.`;
   const canonical = `https://taxi-nice-06.com/secteurs/${data.slug}`;
 
@@ -157,25 +192,24 @@ export default async function SecteurPage({ params }) {
     },
   ];
 
-  const localBusinessJson = {
+  const areaServed =
+    data.localBusiness.locality === "Monaco"
+      ? {
+          "@type": "City",
+          name: "Monaco",
+          containedInPlace: { "@type": "Country", name: "Monaco" },
+        }
+      : { "@type": "City", name: data.localBusiness.locality };
+
+  // Service desservant la ville, rattaché à l'entreprise unique (#organization).
+  const taxiServiceJson = {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": "TaxiService",
     name: data.localBusiness.name,
     image: data.localBusiness.image,
-    telephone: data.localBusiness.telephone,
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: data.localBusiness.locality,
-      addressRegion: data.localBusiness.region,
-      addressCountry: "FR",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: data.localBusiness.latitude,
-      longitude: data.localBusiness.longitude,
-    },
     url: data.localBusiness.url,
-    openingHours: "Mo-Su 00:00-23:59",
+    provider: { "@id": "https://taxi-nice-06.com/#organization" },
+    areaServed,
   };
 
   return (
@@ -217,7 +251,7 @@ export default async function SecteurPage({ params }) {
                   key={index}
                   className="text-lg text-gray-700 leading-relaxed mb-4"
                 >
-                  {paragraph}
+                  {renderMarkdownLinks(paragraph)}
                 </p>
               ))}
               {data.homepageLink && (
@@ -275,7 +309,7 @@ export default async function SecteurPage({ params }) {
               key={index}
               className="text-lg text-gray-700 leading-relaxed mb-4"
             >
-              {paragraph}
+              {renderMarkdownLinks(paragraph)}
             </p>
           ))}
           {data.slug === "nice-hopital-pasteur-2" && (
@@ -629,7 +663,9 @@ export default async function SecteurPage({ params }) {
                   <h3 className="text-xl font-semibold text-gray-900 mb-2">
                     {item.question}
                   </h3>
-                  <p className="text-gray-700 leading-relaxed">{item.answer}</p>
+                  <p className="text-gray-700 leading-relaxed">
+                    {renderMarkdownLinks(item.answer)}
+                  </p>
                 </div>
               ))}
             </div>
@@ -845,7 +881,7 @@ export default async function SecteurPage({ params }) {
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{
-              __html: JSON.stringify(localBusinessJson),
+              __html: JSON.stringify(taxiServiceJson),
             }}
           />
           {Array.isArray(data.faq) && data.faq.length > 0 && (
@@ -860,7 +896,7 @@ export default async function SecteurPage({ params }) {
                     name: item.question,
                     acceptedAnswer: {
                       "@type": "Answer",
-                      text: item.answer,
+                      text: stripMarkdownLinks(item.answer),
                     },
                   })),
                 }),

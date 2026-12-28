@@ -292,7 +292,7 @@ Vous souhaitez visiter la Colline du Château au coucher du soleil ou profiter d
 Pour en savoir plus sur nos services de taxi à Nice et dans la Côte d'Azur :
 
 - ***[Choisir un taxi à Nice : guide pratique (bus, tram, critères)](/blog/taxi-nice-guide-complet-2025)** : article comparatif
-- **[Taxi touristique Nice](/)** : circuits depuis l’accueil
+- **[Taxi touristique Nice](/)** : circuits et réservation
 - **[Réservation en ligne](/reservation)** : Réservez votre taxi sites touristiques Nice en quelques clics
 - **[Office de Tourisme de Nice](https://www.nicecotedazur.org)** : Informations sur les sites touristiques de Nice
 

@@ -14,7 +14,7 @@ Après l’arrêt du tramway et de nombreux bus, un **déplacement nocturne à N
 
 Nous assurons des courses **24h/24 et 7j/7** sur Nice et la métropole. Le prix de la course vous est communiqué à la réservation ; pour la grille indicative jour / nuit et les destinations, consultez la [page tarifs](/tarifs).
 
-Ce guide détaille les situations courantes, les infos utiles à indiquer et comment organiser une prise en charge nocturne sans inventer d’attente ni de majoration « surprise ».
+Ce guide détaille les situations courantes, les infos utiles à indiquer et comment organiser une prise en charge nocturne en toute sérénité.
 
 <div class="kpi-strip">
   <span class="badge success">🌙 Service 24/7</span>
@@ -48,7 +48,7 @@ Ce guide détaille les situations courantes, les infos utiles à indiquer et com
 - **Porte-à-porte** : prise en charge et dépose à l’adresse indiquée
 - **Aéroport** : départ ou arrivée T1 / T2 — détails sur la [page taxi aéroport Nice](/services/taxi-aeroport-nice)
 - **Véhicules récents** : berline ou van selon le nombre de passagers et les bagages
-- **Prix avant le départ** : confirmation à la réservation (voir aussi [/tarifs](/tarifs))
+- **Prix avant le départ** : confirmation à la réservation (voir aussi nos [tarifs](/tarifs))
 
 Nous ne publions pas ici de pourcentage de majoration ni de délais d’attente « garantis » : la disponibilité dépend de l’heure et du trafic ; le mieux est de réserver dès que votre horaire est connu.
 

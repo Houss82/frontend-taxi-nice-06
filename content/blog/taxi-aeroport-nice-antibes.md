@@ -384,7 +384,7 @@ Péninsule de luxe avec ses résidences prestigieuses, ses hôtels 5 étoiles (c
 
 Pour réserver votre taxi depuis l'**aéroport de Nice** vers Antibes avec nos tarifs détaillés et toutes nos options de service, consultez notre [page dédiée aux transferts Nice - Antibes](/secteurs/antibes). Vous y trouverez toutes les informations sur nos prestations, nos véhicules disponibles et nos tarifs pour vos transferts aéroport.
 
-Pour l’offre globale **[taxi à Nice](/)** (tous services), ouvrez également notre accueil.
+Retrouvez également l’ensemble de nos services de **[taxi à Nice](/)**.
 
 <div class="cta">
   <a class="cta-button" href="/reservation">📲 Réserver votre transfert aéroport Nice → Antibes</a>

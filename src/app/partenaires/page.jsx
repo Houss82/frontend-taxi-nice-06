@@ -4,7 +4,7 @@ import Footer from "@/components/Footer.jsx";
 import Navbar from "@/components/Navbar.jsx";
 import SEOBreadcrumb from "@/components/SEOBreadcrumb.jsx";
 import { motion } from "framer-motion";
-import { Building2, HandshakeIcon, Sparkles, Users } from "lucide-react";
+import { Building2, HandshakeIcon, Sparkles } from "lucide-react";
 import Image from "next/image";
 
 export default function PartenairesPage() {
@@ -15,9 +15,6 @@ export default function PartenairesPage() {
       title: "Nos Partenaires - Taxi Nice Côte d'Azur",
     },
   ];
-
-  // Partenaires
-  const partners = [];
 
   const usefulResources = [
     {
@@ -100,14 +97,7 @@ export default function PartenairesPage() {
               partenaires partagent nos valeurs de professionnalisme et de
               service client.
             </p>
-            <div className="grid md:grid-cols-3 gap-6">
-              <div className="p-6 bg-gray-50 rounded-xl">
-                <Users className="w-10 h-10 text-primary mx-auto mb-3" />
-                <h3 className="font-bold text-xl mb-2">
-                  {partners.length}+ Partenaires
-                </h3>
-                <p className="text-gray-600">Réseau établi et fiable</p>
-              </div>
+            <div className="grid md:grid-cols-2 gap-6">
               <div className="p-6 bg-gray-50 rounded-xl">
                 <Sparkles className="w-10 h-10 text-primary mx-auto mb-3" />
                 <h3 className="font-bold text-xl mb-2">Qualité Premium</h3>
@@ -136,8 +126,7 @@ export default function PartenairesPage() {
               Partenaires disponibles sur demande
             </h2>
             <p className="text-lg text-gray-600 leading-relaxed">
-              Notre réseau de partenaires est volontairement confidentiel pour
-              éviter tout échange artificiel de liens. Nous partageons les
+              Nous partageons les
               coordonnées des prestataires lorsque cela répond à une demande
               précise (transport médical, événementiel, tourisme…). Contactez
               directement notre équipe pour être mis en relation avec le service

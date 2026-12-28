@@ -12,7 +12,7 @@ Arriver à la **Gare SNCF de Nice-Ville** avec des bagages, un train en retard o
 
 La **Gare de Nice-Ville** accueille chaque année **plus de 8 millions de voyageurs**, ce qui en fait l'une des gares les plus fréquentées de la région Provence-Alpes-Côte d'Azur. Avec ses **3 sorties principales** et des parkings souvent saturés, savoir où se retrouver avec un chauffeur fait gagner du temps, surtout en haute saison.
 
-Pour **réserver** un trajet depuis ou vers les gares (Nice-Ville, Riquier, Saint-Augustin), utilisez la page commerciale **[Taxi Gare Nice](/secteurs/nice-gare)**. Ici, l'objectif reste l'information pratique sur place.
+Pour **réserver** un trajet depuis ou vers les gares (Nice-Ville, Riquier, Saint-Augustin), consultez notre service **[Taxi Gare Nice](/secteurs/nice-gare)**. Ce guide rassemble les informations pratiques sur place.
 
 <div class="kpi-strip">
   <span class="badge success">📍 Sorties & rendez-vous</span>
@@ -305,7 +305,7 @@ Oui, nous proposons des formules aller-retour avec tarifs dégressifs. Parfait p
 - 👉 **[Taxi Gare Nice — réservation](/secteurs/nice-gare)** – Courses depuis Nice-Ville, Riquier et Saint-Augustin
 - 👉 **[Correspondance Gare → Aéroport](/blog/taxi-nice-gare-aeroport)** – Temps de trajet, terminaux T1/T2 et organisation train–avion
 - 👉 **[Transferts Aéroport Nice](/services/taxi-aeroport-nice)** – Service dédié depuis et vers l'aéroport
-- 👉 **[Taxi à Nice — accueil](/)** – Vue d'ensemble des prestations
+- 👉 **[Taxi à Nice](/)** – Vue d'ensemble des prestations
 - 👉 **[Réserver en ligne](/reservation)** – Formulaire de réservation
 
 ---

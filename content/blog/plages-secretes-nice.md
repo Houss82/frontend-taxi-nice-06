@@ -301,7 +301,7 @@ Nous trouvons le véhicule adapté et pouvons vous conseiller sur les équipemen
   </tbody>
 </table>
 
-👉 Tous les tarifs détaillés sont visibles ici : **[/tarifs](/tarifs)**
+👉 Tous les tarifs détaillés sont visibles ici : **[nos tarifs](/tarifs)**
 
 **Note** : Les tarifs peuvent varier selon l'heure, le trafic et le type de véhicule choisi. Tarif fixe garanti lors de la réservation.
 
@@ -348,7 +348,7 @@ Pour continuer votre découverte de Nice et de la Côte d'Azur :
 - **<a href="/secteurs/cannes">Taxi Nice → Cannes</a>** – Trajets vers Cannes et ses plages
 - **<a href="/services/taxi-aeroport-nice">Transferts Aéroport</a>** – Depuis et vers l'aéroport Nice Côte d'Azur
 - **<a href="/services/van-premium">Van Premium</a>** – Idéal pour groupes et familles
-- **<a href="/">Chauffeur privé & taxi Nice — accueil</a>** – Service complet depuis la page principale
+- **<a href="/">Chauffeur privé & taxi Nice</a>** – Tous nos services
 - **<a href="/reservation">Réserver un taxi</a>** – Réservation en ligne rapide et sécurisée
 
 ---
@@ -421,7 +421,7 @@ Tarif fixe garanti lors de la réservation. Consultez **[nos tarifs complets](/t
 
 ## 📞 Réservez votre taxi pour les plages secrètes de Nice
 
-👉 **Réservation immédiate : [/reservation](/reservation)**  
+👉 **Réservation immédiate : [réserver en ligne](/reservation)**  
 👉 SMS de confirmation **instantané**  
 👉 Service **24/7**  
 👉 Chauffeurs locaux experts de la côte  
@@ -429,7 +429,7 @@ Tarif fixe garanti lors de la réservation. Consultez **[nos tarifs complets](/t
 
 **📞 Téléphone : 06 51 68 36 87**  
 **✉️ Email : taxiniceca@gmail.com**  
-**🌐 Contact : [/contact](/contact)**
+**🌐 Contact : [nous contacter](/contact)**
 
 ---
 

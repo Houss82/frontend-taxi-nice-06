@@ -120,11 +120,11 @@ Coordonnées indiquées sur leur site : **06 09 52 35 45**, **contact@icitaxi.co
 
 Notre métier reste **Nice**, l’aéroport Nice Côte d’Azur, les trajets vers Monaco, Cannes, Menton, Saint-Tropez, et nos propres services (dont le [transport médical à Nice](/blog/transport-medical-nice) lorsque le départ est sur notre zone).
 
-Cet article existe surtout pour répondre clairement :  
+Cet article répond à une question fréquente :  
 _« Je suis à Grasse — qui peut m’assurer le transfert ou le trajet médical conventionné ? »_  
 → **[ICI Taxi à Grasse](https://www.taxi-a-grasse.com/)**.
 
-Si votre départ ou votre arrivée concerne **Nice**, vous pouvez [nous contacter](/contact), consulter nos [tarifs](/tarifs), réserver un [taxi aéroport Nice](/services/taxi-aeroport-nice) ou revenir au **[service taxi depuis Nice](/)** sur notre accueil.
+Si votre départ ou votre arrivée concerne **Nice**, vous pouvez [nous contacter](/contact), consulter nos [tarifs](/tarifs), réserver un [taxi aéroport Nice](/services/taxi-aeroport-nice) ou revenir au **[service taxi depuis Nice](/)**.
 
 ---
 

@@ -282,7 +282,7 @@ Vous passez la soirée dans le centre-ville de Nice et devez rentrer à votre r�
 Pour en savoir plus sur nos services de taxi à Nice :
 
 - ***[Choisir un taxi à Nice : guide pratique (bus, tram, critères)](/blog/taxi-nice-guide-complet-2025)** : article comparatif
-- **[Taxi à Nice 24h/24](/)** : réservation et trajets depuis l’accueil
+- **[Taxi à Nice 24h/24](/)** : réservation et trajets
 - **[Réservation en ligne](/reservation)** : Réservez votre taxi Cimiez en quelques clics
 
 ---

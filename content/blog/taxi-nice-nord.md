@@ -287,7 +287,7 @@ Vous arrivez en train à la gare de Nice-Ville et votre destination se trouve da
 Pour en savoir plus sur nos services de taxi à Nice :
 
 - ***[Choisir un taxi à Nice : guide pratique (bus, tram, critères)](/blog/taxi-nice-guide-complet-2025)** : article comparatif
-- **[Taxi Nice Nord](/)** : prise en charge 24h depuis l’accueil
+- **[Taxi Nice Nord](/)** : prise en charge 24h/24
 - **[Réservation en ligne](/reservation)** : Réservez votre taxi Nice Nord en quelques clics
 
 ---

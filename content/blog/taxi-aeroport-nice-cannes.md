@@ -149,7 +149,7 @@ Nous couvrons **toutes les zones de Cannes** : La Croisette, Le Suquet, Port Can
   </tbody>
 </table>
 
-Avec nous, **pas de surprise**, le tarif est connu à l'avance et votre confort est garanti. Pour en savoir plus sur [notre service de taxi à Nice](/) et découvrir nos autres prestations, parcourez l’accueil du site.
+Avec nous, **pas de surprise**, le tarif est connu à l'avance et votre confort est garanti. Pour en savoir plus sur [notre service de taxi à Nice](/) et découvrir nos autres prestations, parcourez notre page d’accueil.
 
 ---
 
@@ -200,7 +200,7 @@ Offrez-vous un transfert sans stress avec **Taxi Nice Côte d'Azur**.
 👉 [Réservez votre taxi en ligne dès maintenant](https://taxi-nice-06.com/reservation)  
 ou [contactez-nous via notre site](https://taxi-nice-06.com/contact) au **06 51 68 36 87**.
 
-Pour découvrir tous nos services (transferts aéroport, VSL, excursions), consultez le [**taxi à Nice — accueil du service**](/).
+Pour découvrir tous nos services (transferts aéroport, VSL, excursions), consultez notre service de [**taxi à Nice**](/).
 
 **Arrivée en train à Nice ?** Réservez via [Taxi Gare Nice](/secteurs/nice-gare). Pour les sorties et points de rendez-vous à Nice-Ville, voir le [guide pratique gare SNCF](/blog/taxi-nice-gare-sncf).
 

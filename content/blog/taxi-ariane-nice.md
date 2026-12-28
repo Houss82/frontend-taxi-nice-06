@@ -18,7 +18,7 @@ L'Ariane est un quartier résidentiel de l'extrémité nord-est de Nice, au pied
 
 Ce guide s'adresse à celles et ceux qui habitent le quartier, qui y rendent visite, ou qui doivent y être pris en charge pour un rendez-vous plus bas dans la ville. Les besoins les plus fréquents sont simples : descendre vers le centre, rejoindre un train, un avion, ou un établissement de soins. Selon l'heure, les bagages et le point exact de départ, le bus suffit ; dans d'autres cas, une prise en charge à l'adresse évite de chercher un arrêt ou une place.
 
-Le taxi intervient ici comme une option parmi d'autres, utile quand le trajet doit partir d'une résidence précise et arriver à une heure donnée. Les pages déjà consacrées à l'aéroport, à la gare Nice-Ville ou à l'hôpital Pasteur restent les références pour ces sujets. Ce guide ne les remplace pas.
+Le taxi intervient ici comme une option parmi d'autres, utile quand le trajet doit partir d'une résidence précise et arriver à une heure donnée.
 
 ## Où se trouve le quartier de L'Ariane ?
 
@@ -55,7 +55,7 @@ Le centre, ici, désigne surtout les secteurs où l'on a un rendez-vous : autour
 
 Le point de départ change la donne. Une adresse en haut d'un ensemble et une adresse déjà proche du boulevard ne représentent pas le même chemin jusqu'à la voie principale. Les travaux, un marché, une manifestation ou simplement l'heure de pointe peuvent allonger la descente vers le Paillon puis le centre. Il est plus juste de parler d'un trajet variable que d'un temps de référence.
 
-Si le besoin est une course à Nice, sans sujet aéroport ou hôpital, la page générale du [service de taxi à Nice](/) regroupe la réservation et les prestations. Cet article reste centré sur L'Ariane ; il ne reprend pas le propos de cette page d'accueil.
+Pour une course à Nice, notre [service de taxi à Nice](/) présente la réservation et les prestations.
 
 ## L'Ariane et l'aéroport Nice Côte d'Azur
 
@@ -67,7 +67,7 @@ Réserver à l'avance sert surtout quand le vol est tôt, quand plusieurs person
 
 Le même principe vaut pour un train. L'information qui compte est l'heure du train, le volume de bagages et l'endroit exact où il faut être pris en charge. La gare se situe en contrebas, dans le centre. Le trajet y mêle donc la descente depuis L'Ariane et les conditions de circulation du jour autour de la gare.
 
-Une dépose devant la gare n'est pas une visite du quartier de la gare. Pour les accès, les quais et la façon de réserver un départ ou une arrivée à Nice-Ville, la page [taxi gare Nice](/secteurs/nice-gare) est la bonne adresse. Ici, on se limite au fait de partir de L'Ariane vers ce train.
+Une dépose devant la gare n'est pas une visite du quartier de la gare. Pour les accès, les quais et la façon de réserver un départ ou une arrivée à Nice-Ville, la page [taxi gare Nice](/secteurs/nice-gare) est la bonne adresse.
 
 ## L'Ariane, l'hôpital Pasteur et les trajets de soins
 
@@ -75,13 +75,13 @@ Deux demandes sont souvent mélangées. Il faut les séparer.
 
 La première est un simple déplacement vers l'hôpital Pasteur ou un rendez-vous médical proche : consultation, visite, accompagnement d'un proche. C'est une course vers un établissement situé plus bas dans Nice, avec les mêmes variables que n'importe quel autre trajet : adresse de départ, heure du rendez-vous, possibilité d'un retour. Les conditions d'accès au site sont décrites sur la page [taxi hôpital Pasteur](/secteurs/nice-hopital-pasteur-2).
 
-La seconde est un transport lié à une prescription et à une prise en charge par l'Assurance Maladie. Toutes les courses vers un hôpital n'entrent pas dans ce cadre. Un trajet n'est pas « automatiquement remboursé » parce que la destination est Pasteur. Lorsqu'un transport assis conventionné correspond à la situation, les conditions, les documents et la réservation relèvent de la page [taxi conventionné à Nice](/services/vsl). Ce guide ne reprend pas ces règles et ne promet aucune prise en charge.
+La seconde est un transport lié à une prescription et à une prise en charge par l'Assurance Maladie. Toutes les courses vers un hôpital n'entrent pas dans ce cadre. Un trajet n'est pas « automatiquement remboursé » parce que la destination est Pasteur. Lorsqu'un transport assis conventionné correspond à la situation, les conditions, les documents et la réservation relèvent de la page [taxi conventionné à Nice](/services/vsl). Aucune prise en charge n'est garantie d'avance.
 
 ## Temps de trajet et tarif
 
 Aucune durée fixe n'est indiquée ici. Le temps entre L'Ariane et le centre, la gare, l'aéroport ou Pasteur change avec le trafic, l'heure et le seuil exact de la résidence. Annoncer une fourchette unique donnerait une fausse précision.
 
-Le prix n'est pas affiché dans cet article pour la même raison : il dépend du départ, de l'arrivée et du véhicule. Il est communiqué au moment de la réservation. La grille générale des courses est publiée à part, sur la page des tarifs.
+Le prix dépend du départ, de l'arrivée et du véhicule. Il est communiqué au moment de la réservation. La grille générale des courses est publiée à part, sur la page des tarifs.
 
 ## Réserver une prise en charge depuis L'Ariane
 
@@ -126,7 +126,7 @@ Le service est annoncé de jour comme de nuit. Pour un horaire très tôt ou tr�
 
 ### Comment connaître le tarif avant le trajet ?
 
-Le prix est indiqué au moment de la réservation, selon le départ, l'arrivée et le véhicule. La page tarifs donne la grille générale. Cet article n'affiche pas de prix par destination.
+Le prix est indiqué au moment de la réservation, selon le départ, l'arrivée et le véhicule. La page tarifs donne la grille générale.
 
 ### Peut-on rejoindre l'hôpital Pasteur depuis L'Ariane ?
 

@@ -85,7 +85,7 @@ L'accès peut être compliqué :
 
 **Tarif taxi depuis Nice centre** : À partir de 12€ (trajet 5-8 minutes)
 
-**Lien interne** : 👉 [Découvrez aussi nos secteurs desservis à Nice](/secteurs)
+👉 [Découvrez aussi nos secteurs desservis à Nice](/secteurs)
 
 ---
 
@@ -129,9 +129,9 @@ Les visiteurs s'y retrouvent souvent à **marcher longtemps sous le soleil**, su
 
 **Tarif taxi depuis Nice centre** : À partir de 15€ (trajet 10-15 minutes)
 
-**Liens internes recommandés** :
+**À lire aussi** :
 
-- 👉 [Explorez aussi nos excursions locales](/services/excursions)
+- 👉 [Explorez aussi nos excursions locales](/services/excursions-decouvertes)
 - 👉 [Guide Nice centre – ce qu'il faut savoir](/secteurs/nice-centre-ville)
 
 ---
@@ -175,7 +175,7 @@ Accès compliqué pour les non-initiés :
 
 **Tarif taxi depuis Nice centre** : À partir de 18€ (trajet 12-18 minutes)
 
-**Liens internes** :
+**À lire aussi** :
 
 - 👉 [Lisez aussi : Les plages secrètes de Nice](/blog/plages-secretes-nice)
 - 👉 [Taxi Port Lympia Nice](/secteurs/nice-port-lympia) – Accès côté Est / Cap de Nice
@@ -219,7 +219,7 @@ Zones avec :
 
 **Tarif taxi depuis Nice centre** : À partir de 10€ (trajet 5-8 minutes)
 
-**Liens internes** :
+**À lire aussi** :
 
 - 👉 [Voir aussi : Nos recommandations Nice → Monaco](/secteurs/monaco)
 - 👉 [Taxi Nice centre-ville](/secteurs/nice-centre-ville) – Déplacements dans Nice
@@ -389,7 +389,7 @@ Pour continuer votre découverte de Nice et de nos services :
 - 👉 [Nos secteurs](/secteurs) – Toutes les zones desservies
 - 👉 [Réservation transport local](/reservation) – Réservez votre trajet en ligne
 - 👉 [Blog – Plages secrètes](/blog/plages-secretes-nice) – Découvrez d'autres spots
-- 👉 [Excursions Côte d'Azur](/services/excursions) – Circuits personnalisés
+- 👉 [Excursions Côte d'Azur](/services/excursions-decouvertes) – Circuits personnalisés
 - 👉 [Nice → Monaco](/secteurs/monaco) – Transfert premium vers la Principauté
 - 👉 [Nice → Cannes](/secteurs/cannes) – Le trajet le plus demandé
 - 👉 [Transferts aéroport Nice](/services/taxi-aeroport-nice) – Service complet 24/7

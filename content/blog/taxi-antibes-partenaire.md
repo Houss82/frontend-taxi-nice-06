@@ -1,7 +1,7 @@
 ---
 title: "Taxi Antibes & Juan-les-Pins : recommandation locale (question fréquente)"
 date: "2025-11-07"
-excerpt: "Vous cherchez un taxi sur Antibes ou Juan-les-Pins alors que nous intervenons surtout depuis Nice ? Réponse courte et pratique, sans lien commercial tiers."
+excerpt: "Vous cherchez un taxi sur Antibes ou Juan-les-Pins alors que nous intervenons surtout depuis Nice ? Réponse courte et pratique."
 image: "/partenaire-antibes.jpeg"
 category: "Transferts Aéroport"
 author: "Taxi Nice Côte d'Azur"
@@ -16,12 +16,12 @@ Si vous cherchez **un taxi à Antibes**, vous croiserez souvent cette équipe da
 
 Ce n’est pas une “offre groupée” ni un partenaire commercial à mettre en avant : **une recommandation pratique** pour ceux qui ne sont pas sur notre zone d’intervention habituelle mais restent sur le même bassin (aéroport de Nice, déplacements le long de la côte, etc.).
 
-## Ce que vous pouvez en attendre (sans promesse marketing)
+## Ce que vous pouvez en attendre
 
-Comme pour tout taxi sérieux, l’idée est de vérifier **horaires**, **type de véhicule** et **prix** directement avec le prestataire. Les besoins varient : vol tôt le matin, bagages, famille, trajet médical… Les réponses se trouvent sur leur site ou au téléphone ; nous ne les détaillons pas ici pour éviter les pages qui ressemblent à une brochure.
+Comme pour tout taxi sérieux, l’idée est de vérifier **horaires**, **type de véhicule** et **prix** directement avec le prestataire. Les besoins varient : vol tôt le matin, bagages, famille, trajet médical… Les réponses se trouvent sur leur site ou au téléphone.
 
 ## Et nous, Taxi Nice ?
 
-Notre métier reste **Nice**, l’aéroport et les trajets que nous assurons nous-mêmes. Cet article existe surtout pour répondre à une question fréquente : _“Connaissez-vous un taxi du côté d’Antibes ?”_ — avec une réponse courte et factuelle, sans lien sortant.
+Notre métier reste **Nice**, l’aéroport et les trajets que nous assurons nous-mêmes. Cet article répond à une question fréquente : _“Connaissez-vous un taxi du côté d’Antibes ?”_ — avec une réponse courte et factuelle.
 
-Si votre départ ou votre arrivée concerne **Nice**, vous pouvez bien sûr [nous contacter](/contact), consulter nos [tarifs](/tarifs) ou le **[service taxi depuis Nice](/)** sur notre accueil.
+Si votre départ ou votre arrivée concerne **Nice**, vous pouvez bien sûr [nous contacter](/contact), consulter nos [tarifs](/tarifs) ou le **[service taxi depuis Nice](/)**.

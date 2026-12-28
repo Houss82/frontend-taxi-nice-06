@@ -50,7 +50,7 @@ Selon le [CHU de Nice](https://www.chu-nice.fr/) et le [Centre Antoine Lacassagn
     </tr>
     <tr style="background-color: #f9fafb;">
       <td style="padding: 12px; border: 1px solid #e5e7eb;"><strong>Personne restant dans son fauteuil roulant</strong></td>
-      <td style="padding: 12px; border: 1px solid #e5e7eb;">Hors promesse de ce guide — transporteur TPMR / solution adaptée ; nous n’affirmons pas disposer d’un véhicule dédié</td>
+      <td style="padding: 12px; border: 1px solid #e5e7eb;">Transporteur TPMR ou solution adaptée ; notre service ne prévoit pas de véhicule dédié</td>
     </tr>
   </tbody>
 </table>

@@ -409,7 +409,7 @@ Les zones d'activité économique de Nice évoluent constamment pour répondre a
 
 ---
 
-Pour **taxi Nice aéroport, gare et zones d’activité**, consultez l’[**accueil du service**](/).
+Pour vos trajets en **taxi à Nice vers l’aéroport, la gare et les zones d’activité**, consultez notre [**page d’accueil**](/).
 
 <div class="cta">
   <a class="cta-button" href="/reservation">🚖 Réserver un taxi pour vos déplacements professionnels</a>

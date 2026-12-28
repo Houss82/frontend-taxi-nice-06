@@ -61,7 +61,7 @@ export default function About() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.3, ease: "easeOut" }}
               >
-                Depuis plus de 15 ans, nous offrons un service de transport de
+                Entreprise immatriculée en 2016, nous offrons un service de transport de
                 qualité sur la Côte d'Azur. Notre équipe de chauffeurs
                 professionnels vous garantit confort, sécurité et ponctualité.
               </motion.p>
@@ -148,8 +148,8 @@ export default function About() {
             </div>
             <div className="absolute -top-6 -right-6 bg-primary text-white rounded-xl p-4 shadow-lg">
               <div className="text-center">
-                <div className="text-2xl font-bold">15+</div>
-                <div className="text-sm">Années d'expérience</div>
+                <div className="text-sm">Immatriculée en</div>
+                <div className="text-2xl font-bold">2016</div>
               </div>
             </div>
           </div>

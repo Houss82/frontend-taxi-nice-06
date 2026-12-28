@@ -13,7 +13,7 @@ published: true
 
 **L’Arénas** est le quartier d’affaires situé face à l’aéroport Nice Côte d’Azur. Salariés, visiteurs de sièges et clients d’hôtels y enchaînent souvent un vol et une réunion le même jour.
 
-Ce guide concerne les **départs et arrivées à L’Arénas**. Le service aéroport général est sur [taxi aéroport Nice](/services/taxi-aeroport-nice). L’offre entreprises plus large est dans le [guide taxi affaires](/blog/taxi-affaires-nice-professionnels). Saint-Augustin, plus résidentiel, a son propre article.
+Ce guide concerne les **départs et arrivées à L’Arénas**. Le service aéroport général est sur [taxi aéroport Nice](/services/taxi-aeroport-nice). L’offre entreprises plus large est dans le [guide taxi affaires](/blog/taxi-affaires-nice-professionnels).
 
 <div class="kpi-strip">
   <span class="badge success">💼 L'Arénas</span>
@@ -31,7 +31,7 @@ Indiquez le nom de l’immeuble, de l’hôtel ou l’adresse complète : le sec
 - **T1 ou T2** : trajet court, mais le choix du terminal et l’heure de pointe comptent. Précisez le numéro de vol si vous venez d’atterrir ou si vous partez.
 - **Hôtels d’affaires** : hall ou point de dépose indiqué à la réservation.
 - **Nice centre / gare** : retour en ville après les réunions.
-- **Sophia Antipolis** : mission possible dans la journée — page service [aéroport ↔ Sophia](/services/taxi-aeroport-nice-sophia-antipolis).
+- **Sophia Antipolis** : mission possible dans la journée — voir notre service [aéroport ↔ Sophia](/services/taxi-aeroport-nice-sophia-antipolis).
 
 <div class="info-box">
 <strong>Équipe :</strong> si vous êtes plusieurs avec des bagages, un van peut éviter plusieurs berlines. Voir [taxi van Nice](/services/van-premium) et précisez le nombre de personnes.

@@ -327,7 +327,7 @@ Pendant l'Ironman, Nice connaît des **modifications majeures de circulation** e
 - **Aller-retour journée complète** : Tarifs préférentiels pour suivre la course
 - **Transport matériel vélo** : Service spécialisé pour transporter les vélos
 
-**Lien interne** : 👉 [Découvrez nos services de transport pour événements](/services/transferts-evenements)
+👉 [Découvrez nos services de transport pour événements](/services/transferts-evenements)
 
 ---
 
@@ -588,7 +588,7 @@ Nos chauffeurs locaux connaissent parfaitement les événements, les meilleurs p
 
 **Bon à savoir** : L'Ironman de Nice est l'un des événements sportifs les plus photographiés de la Côte d'Azur. N'oubliez pas votre appareil photo pour immortaliser ces moments exceptionnels !
 
-Pour le **[taxi Nice centre & événements**](/), l’accueil du site regroupe réservation et infos pratiques.
+Pour le **[taxi Nice centre & événements](/)**, retrouvez la réservation et les infos pratiques sur notre page d’accueil.
 
 ---
 

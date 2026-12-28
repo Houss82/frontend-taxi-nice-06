@@ -17,13 +17,13 @@ export default function SeoContent() {
   // Contenu SEO en français
   const seoTitle = "Taxi Nice Côte d'Azur - Service de Transport Premium 7j/7";
   const seoIntro =
-    "Découvrez notre service de Taxi Nice professionnel à Nice et sur toute la Côte d'Azur. Avec plus de 15 ans d'expérience, nous offrons des solutions de transport de qualité supérieure pour tous vos déplacements dans la région.";
+    "Découvrez notre service de Taxi Nice professionnel à Nice et sur toute la Côte d'Azur. Entreprise immatriculée en 2016, nous offrons des solutions de transport de qualité supérieure pour tous vos déplacements dans la région.";
 
   const sections = {
     section1: {
       title: "Notre Expertise en Transport sur la Côte d'Azur",
       content:
-        "Depuis 2008, notre entreprise Taxi Nice s'est imposée comme un acteur incontournable du transport privé dans les Alpes-Maritimes. Nous connaissons parfaitement les routes, les trafics et les meilleurs itinéraires pour vous faire gagner du temps. Notre flotte de véhicules Mercedes haut de gamme assure votre confort et votre sécurité lors de chaque trajet. Que ce soit pour un transfert aéroport Nice Côte d'Azur, un déplacement professionnel ou une sortie touristique, nous adaptons notre service Taxi Nice à vos besoins spécifiques.",
+        "Entreprise immatriculée en 2016, Taxi Nice s'est imposée comme un acteur incontournable du transport privé dans les Alpes-Maritimes. Nous connaissons parfaitement les routes, les trafics et les meilleurs itinéraires pour vous faire gagner du temps. Notre flotte de véhicules Mercedes haut de gamme assure votre confort et votre sécurité lors de chaque trajet. Que ce soit pour un transfert aéroport Nice Côte d'Azur, un déplacement professionnel ou une sortie touristique, nous adaptons notre service Taxi Nice à vos besoins spécifiques.",
     },
     section2: {
       title: "Services de Transport Personnalisés",

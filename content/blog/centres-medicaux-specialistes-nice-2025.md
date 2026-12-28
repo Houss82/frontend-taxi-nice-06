@@ -414,7 +414,7 @@ Le **Centre Antoine Lacassagne** est le centre de référence pour la cancérolo
 
 ---
 
-Pour le **taxi conventionné** et le reste de l’offre, l’[**accueil du site**](/) oriente vers VSL et réservation.
+Pour le **taxi conventionné** et nos autres services, consultez notre [**page d’accueil**](/).
 
 <div class="cta">
   <a class="cta-button" href="/reservation">🚑 Réserver un taxi conventionné pour vos déplacements médicaux</a>

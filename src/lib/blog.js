@@ -5,8 +5,18 @@ import rehypeRaw from "rehype-raw";
 import rehypeStringify from "rehype-stringify";
 import { remark } from "remark";
 import remarkRehype from "remark-rehype";
+import { GOOGLE_REVIEWS } from "@/config/reviews";
 
 const postsDirectory = path.join(process.cwd(), "content/blog");
+
+/** Remplace les jetons d’avis par la constante centralisée GOOGLE_REVIEWS. */
+function applyGoogleReviewsTokens(value) {
+  if (!value) return value;
+  return String(value)
+    .replaceAll("{{GOOGLE_REVIEWS.rating}}", String(GOOGLE_REVIEWS.rating))
+    .replaceAll("{{GOOGLE_REVIEWS.count}}", String(GOOGLE_REVIEWS.count))
+    .replaceAll("{{GOOGLE_REVIEWS.label}}", GOOGLE_REVIEWS.label);
+}
 
 /** Brouillon si `published: false` dans le frontmatter ; absent = publié. */
 export function isPostPublished(data) {
@@ -48,7 +58,9 @@ export function getAllPosts() {
         slug,
         title: data.title || "Sans titre",
         date: data.date || new Date().toISOString(),
-        excerpt: data.excerpt || content.substring(0, 150) + "...",
+        excerpt: applyGoogleReviewsTokens(
+          data.excerpt || content.substring(0, 150) + "..."
+        ),
         image: data.image || "/bg-image.png",
         category: data.category || "Actualités",
         author: data.author || "Taxi Nice Côte d'Azur",
@@ -56,6 +68,9 @@ export function getAllPosts() {
         // Champ optionnel : dernière modification significative (sitemap lastmod)
         updatedAt: data.updatedAt || null,
         keywords: normalizeKeywords(data.keywords),
+        excerpt: applyGoogleReviewsTokens(
+          data.excerpt || content.substring(0, 150) + "..."
+        ),
       };
     })
     .filter((post) => isPostPublished(post));
@@ -68,6 +83,86 @@ export function getAllPosts() {
       return -1;
     }
   });
+}
+
+// Le Markdown placé dans un bloc HTML brut (<details>, <div>, <table>) n'est
+// pas interprété par remark : on convertit ici les liens et le gras restés en texte.
+const RAW_LINK_RE = /(\*\*)?\[([^\]\n]+)\]\(((?:\/|https?:\/\/)[^\s)]+)\)(\*\*)?/g;
+const RAW_BOLD_RE = /\*\*([^*\n]+?)\*\*/g;
+const SKIPPED_TAGS = new Set(["a", "code", "pre", "script", "style"]);
+
+function splitRawLinks(value) {
+  const nodes = [];
+  let last = 0;
+  for (const match of value.matchAll(RAW_LINK_RE)) {
+    const [full, open, label, href, close] = match;
+    const bold = Boolean(open && close);
+    const start = match.index + (open && !bold ? open.length : 0);
+    const end = match.index + full.length - (close && !bold ? close.length : 0);
+    if (start > last) nodes.push({ type: "text", value: value.slice(last, start) });
+    const link = {
+      type: "element",
+      tagName: "a",
+      properties: { href },
+      children: [{ type: "text", value: label }],
+    };
+    nodes.push(
+      bold
+        ? { type: "element", tagName: "strong", properties: {}, children: [link] }
+        : link
+    );
+    last = end;
+  }
+  if (!nodes.length) return null;
+  if (last < value.length) nodes.push({ type: "text", value: value.slice(last) });
+  return nodes;
+}
+
+function splitRawBold(value) {
+  const nodes = [];
+  let last = 0;
+  for (const match of value.matchAll(RAW_BOLD_RE)) {
+    const [full, label] = match;
+    if (match.index > last) {
+      nodes.push({ type: "text", value: value.slice(last, match.index) });
+    }
+    nodes.push({
+      type: "element",
+      tagName: "strong",
+      properties: {},
+      children: [{ type: "text", value: label }],
+    });
+    last = match.index + full.length;
+  }
+  if (!nodes.length) return null;
+  if (last < value.length) nodes.push({ type: "text", value: value.slice(last) });
+  return nodes;
+}
+
+function splitRawMarkdown(value) {
+  const withLinks = splitRawLinks(value);
+  const source = withLinks || [{ type: "text", value }];
+  let changed = Boolean(withLinks);
+  const nodes = source.flatMap((node) => {
+    if (node.type !== "text") return [node];
+    const bold = splitRawBold(node.value);
+    if (!bold) return [node];
+    changed = true;
+    return bold;
+  });
+  return changed ? nodes : null;
+}
+
+function rehypeRawHtmlLinks() {
+  const walk = (node) => {
+    if (!node.children || SKIPPED_TAGS.has(node.tagName)) return;
+    node.children = node.children.flatMap((child) => {
+      if (child.type === "text") return splitRawMarkdown(child.value) || [child];
+      walk(child);
+      return [child];
+    });
+  };
+  return (tree) => walk(tree);
 }
 
 // Récupérer un article par son slug
@@ -85,12 +180,15 @@ export async function getPostBySlug(slug) {
     return null;
   }
 
+  const resolvedContent = applyGoogleReviewsTokens(content);
+
   // Convertir le markdown en HTML avec support du HTML brut
   const processedContent = await remark()
     .use(remarkRehype, { allowDangerousHtml: true })
     .use(rehypeRaw)
+    .use(rehypeRawHtmlLinks)
     .use(rehypeStringify, { allowDangerousHtml: true })
-    .process(content);
+    .process(resolvedContent);
   const contentHtml = processedContent.toString();
 
   return {
@@ -98,13 +196,18 @@ export async function getPostBySlug(slug) {
     contentHtml,
     title: data.title || "Sans titre",
     date: data.date || new Date().toISOString(),
-    excerpt: data.excerpt || content.substring(0, 150) + "...",
+    excerpt: applyGoogleReviewsTokens(
+      data.excerpt || content.substring(0, 150) + "..."
+    ),
     image: data.image || "/bg-image.png",
     category: data.category || "Actualités",
     author: data.author || "Taxi Nice Côte d'Azur",
     ...data,
     updatedAt: data.updatedAt || null,
     keywords: normalizeKeywords(data.keywords),
+    excerpt: applyGoogleReviewsTokens(
+      data.excerpt || content.substring(0, 150) + "..."
+    ),
   };
 }
 

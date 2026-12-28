@@ -11,7 +11,7 @@ published: true
 
 À l'arrivée à Nice — par avion, train ou croisière — le premier besoin est souvent simple : rejoindre son **hôtel** avec les bagages, sans chercher une place de stationnement ni multiplier les correspondances. Ce guide explique comment organiser un **taxi vers un hôtel à Nice** : prise en charge, dépose à la porte et trajets les plus fréquents.
 
-Depuis l'**aéroport Nice Côte d'Azur**, la **gare de Nice-Ville** ou le **Port Lympia**, nous desservons les zones hôtelières (Promenade des Anglais, Vieux-Nice, centre-ville, Cimiez, port, Mont-Boron, Fabron, Magnan, etc.). Pour **réserver** un transfert aéroport ou une course depuis le port, utilisez les pages services dédiées ; ici l'objectif reste l'organisation du trajet jusqu'à l'hébergement.
+Depuis l'**aéroport Nice Côte d'Azur**, la **gare de Nice-Ville** ou le **Port Lympia**, nous desservons les zones hôtelières (Promenade des Anglais, Vieux-Nice, centre-ville, Cimiez, port, Mont-Boron, Fabron, Magnan, etc.). Ce guide vous aide à organiser le trajet jusqu'à votre hébergement.
 
 Selon l'[Office de Tourisme de Nice](https://www.nicecotedazur.org) et l'[aéroport Nice Côte d'Azur](https://www.nice.aeroport.fr/), Nice concentre une offre hôtelière répartie sur tous les quartiers : indiquer l'adresse exacte de l'hôtel à la réservation facilite la dépose.
 
@@ -161,7 +161,7 @@ Les courses dans le [centre-ville de Nice](/secteurs/nice-centre-ville) (hôtels
 
 ## 🔗 Liens utiles
 
-- [taxi à Nice](/) – Accueil du service et courses locales
+- [taxi à Nice](/) – Nos services et courses locales
 - [Taxi aéroport Nice](/services/taxi-aeroport-nice) – Transferts T1 / T2
 - [Aéroport Nice → Villefranche](/blog/taxi-aeroport-nice-villefranche) – hôtels baie / Darse
 - [Aéroport Nice → Beaulieu](/blog/taxi-aeroport-nice-beaulieu) – Villa Kerylos et Cap Ferrat

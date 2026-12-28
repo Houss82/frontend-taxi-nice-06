@@ -20,7 +20,7 @@ export default function Footer() {
             </div>
             <p className="text-white/80 leading-relaxed">
               Votre partenaire de confiance pour tous vos déplacements sur la
-              Côte d'Azur depuis 2008.
+              Côte d'Azur. Entreprise immatriculée en 2016.
             </p>
           </div>
 
@@ -47,7 +47,7 @@ export default function Footer() {
                 className="flex items-center space-x-3 hover:text-white/70 transition-colors"
               >
                 <MapPin className="w-4 h-4 text-white/90" />
-                <span>Nice, Côte d'Azur</span>
+                <span>10 rue Blacas, 06000 Nice</span>
               </a>
               <Link
                 href="/taxi-nice-numero"

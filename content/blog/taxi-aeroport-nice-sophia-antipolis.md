@@ -2,7 +2,7 @@
 title: "Aéroport Nice → Sophia Antipolis : Trajet, Zones & Conseils Pratiques"
 date: "2026-09-01"
 updatedAt: "2026-10-20"
-excerpt: "Guide pratique aéroport Nice → Sophia Antipolis : durée, A8, heures de pointe, zones (Lucioles, Dolines, campus). Pour réserver le transfert, voir la page service dédiée."
+excerpt: "Guide pratique aéroport Nice → Sophia Antipolis : durée, A8, heures de pointe, zones (Lucioles, Dolines, campus)."
 image: "/taxi-aeroport-nice-sophia-antipolis-1.jpg"
 category: "Transferts Aéroport"
 author: "Taxi Nice Côte d'Azur"
@@ -12,7 +12,7 @@ published: true
 
 **Sophia Antipolis**, technopole répartie sur **Valbonne, Biot, Mougins et le secteur d’Antibes**, se trouve à environ **20 km de l’aéroport Nice Côte d’Azur**, sans train direct. Pour une mission, un entretien ou un campus, le trajet en taxi évite les correspondances bus.
 
-Cet article est un **guide pratique** (itinéraire, trafic, zones de dépose, cas d’usage). Pour réserver le transfert et voir l’offre dédiée, utilisez la page commerciale **[taxi aéroport Nice – Sophia Antipolis](/services/taxi-aeroport-nice-sophia-antipolis)**. Le hub général reste la [page taxi aéroport Nice](/services/taxi-aeroport-nice).
+Cet article est un **guide pratique** (itinéraire, trafic, zones de dépose, cas d’usage). Pour réserver le transfert et voir l’offre dédiée, consultez notre service **[taxi aéroport Nice – Sophia Antipolis](/services/taxi-aeroport-nice-sophia-antipolis)**. Tous nos transferts sont présentés sur la [page taxi aéroport Nice](/services/taxi-aeroport-nice).
 
 <div class="kpi-strip">
   <span class="badge success">🚗 Transfert direct 25-35 min</span>
@@ -99,7 +99,7 @@ Les montants dépendent de l’horaire, du véhicule et du point exact de dépos
 - Grille indicative générale : [page tarifs](/tarifs)
 - Offre et réservation du trajet aéroport ↔ Sophia : [page Sophia Antipolis](/services/taxi-aeroport-nice-sophia-antipolis)
 
-À la prise en charge aéroport, le service peut inclure panneau nominatif et suivi de vol lorsque vous les avez demandés à la réservation. Une facture peut être fournie pour les notes de frais — modalités sur la page service.
+À la prise en charge aéroport, le service peut inclure panneau nominatif et suivi de vol lorsque vous les avez demandés à la réservation. Une facture peut être fournie pour les notes de frais — modalités précisées à la réservation.
 
 ---
 
@@ -162,8 +162,8 @@ Votre équipe arrive par plusieurs vols pour un séminaire. Nous coordonnons les
 
 ## 🔗 Liens utiles
 
-- **[Taxi aéroport Nice – Sophia Antipolis](/services/taxi-aeroport-nice-sophia-antipolis)** : page service et réservation
-- **[Taxi aéroport Nice](/services/taxi-aeroport-nice)** : hub Terminal 1 & 2
+- **[Taxi aéroport Nice – Sophia Antipolis](/services/taxi-aeroport-nice-sophia-antipolis)** : présentation et réservation
+- **[Taxi aéroport Nice](/services/taxi-aeroport-nice)** : transferts Terminal 1 & 2
 - **[Guide transfert aéroport](/blog/guide-transfert-aeroport-nice)** : préparation générale du transfert
 - **[Taxi aéroport Nice vers Antibes](/blog/taxi-aeroport-nice-antibes)** : commune voisine
 - **[Taxi groupe / van](/blog/taxi-groupe-nice-van-7-places)** : équipes et séminaires
@@ -175,7 +175,7 @@ Votre équipe arrive par plusieurs vols pour un séminaire. Nous coordonnons les
 
 ### Combien coûte un taxi de l'aéroport de Nice à Sophia Antipolis ?
 
-Le prix dépend de l’horaire, du véhicule et de l’adresse exacte. Il est **confirmé à la réservation**. Ordres de grandeur sur [/tarifs](/tarifs) et détails du service sur la [page Sophia Antipolis](/services/taxi-aeroport-nice-sophia-antipolis).
+Le prix dépend de l’horaire, du véhicule et de l’adresse exacte. Il est **confirmé à la réservation**. Ordres de grandeur sur la page [tarifs](/tarifs) et détails du service sur la [page Sophia Antipolis](/services/taxi-aeroport-nice-sophia-antipolis).
 
 ### Combien de temps dure le trajet ?
 
@@ -187,7 +187,7 @@ Indiquez le **nom de l’entreprise ou l’adresse complète** à la réservatio
 
 ### Fournissez-vous une facture pour ma note de frais ?
 
-Oui, une facture peut être fournie selon les modalités indiquées lors de la réservation / sur la page service.
+Oui, une facture peut être fournie selon les modalités indiquées lors de la réservation.
 
 ### Week-end ou nuit : le prix change-t-il ?
 

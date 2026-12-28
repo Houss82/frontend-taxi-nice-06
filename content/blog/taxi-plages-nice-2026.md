@@ -189,7 +189,7 @@ Oui. Service **24/7**. Idéal pour les départs matinaux vers les plages avant l
 
 ---
 
-Un **[chauffeur privé à Nice](/)** peut vous déposer près des plages ; réservation et flotte sont sur l’accueil.
+Un **[chauffeur privé à Nice](/)** peut vous déposer près des plages ; réservation et véhicules sont présentés sur notre page d’accueil.
 
 <div class="cta-box">
 <strong>🚖 Besoin d'un taxi pour les plages de Nice ?</strong><br/>

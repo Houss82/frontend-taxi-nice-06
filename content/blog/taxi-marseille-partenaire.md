@@ -34,4 +34,4 @@ Pour un trajet **Marseille → aéroport Marignane**, **gare Saint-Charles → h
 
 Notre métier reste **Nice**, l’aéroport Nice Côte d’Azur, les trajets vers Monaco, Cannes, Antibes, Saint-Tropez, Menton et les services que nous assurons nous-mêmes. Cet article répond surtout à une question fréquente : _“Connaissez-vous un taxi fiable à Marseille ?”_
 
-Si votre départ ou votre arrivée concerne **Nice**, vous pouvez bien sûr [nous contacter](/contact), consulter nos [tarifs](/tarifs), réserver un [taxi aéroport Nice](/services/taxi-aeroport-nice) ou revenir au **[service taxi depuis Nice](/)** sur notre accueil.
+Si votre départ ou votre arrivée concerne **Nice**, vous pouvez bien sûr [nous contacter](/contact), consulter nos [tarifs](/tarifs), réserver un [taxi aéroport Nice](/services/taxi-aeroport-nice) ou revenir au **[service taxi depuis Nice](/)**.

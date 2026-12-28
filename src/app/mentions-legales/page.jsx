@@ -64,22 +64,16 @@ export default function MentionsLegalesPage() {
               </h2>
               <div className="bg-gray-50 p-6 rounded-lg mb-8">
                 <p className="text-gray-700 mb-2">
-                  <strong>Raison sociale :</strong> Taxi Nice Côte d'Azur
+                  <strong>Nom commercial :</strong> Taxi Nice 06
                 </p>
                 <p className="text-gray-700 mb-2">
-                  <strong>Forme juridique :</strong> Entreprise individuelle
-                </p>
-                <p className="text-gray-700 mb-2">
-                  <strong>Adresse :</strong> Nice, Côte d'Azur, France
+                  <strong>Adresse :</strong> 10 rue Blacas, 06000 Nice, France
                 </p>
                 <p className="text-gray-700 mb-2">
                   <strong>Téléphone :</strong> 06 51 68 36 87
                 </p>
                 <p className="text-gray-700 mb-2">
                   <strong>Email :</strong> taxiniceca@gmail.com
-                </p>
-                <p className="text-gray-700 mb-2">
-                  <strong>Directeur de publication :</strong> [Nom du gérant]
                 </p>
               </div>
 
@@ -89,13 +83,14 @@ export default function MentionsLegalesPage() {
               </h2>
               <div className="bg-gray-50 p-6 rounded-lg mb-8">
                 <p className="text-gray-700 mb-2">
-                  <strong>Hébergeur :</strong> [Nom de l'hébergeur]
+                  <strong>Hébergeur :</strong> Vercel Inc.
                 </p>
                 <p className="text-gray-700 mb-2">
-                  <strong>Adresse :</strong> [Adresse de l'hébergeur]
+                  <strong>Adresse :</strong> 440 N Barranca Avenue #4133,
+                  Covina, CA 91723, États-Unis
                 </p>
                 <p className="text-gray-700 mb-2">
-                  <strong>Téléphone :</strong> [Téléphone de l'hébergeur]
+                  <strong>Site web :</strong> vercel.com
                 </p>
               </div>
 
@@ -129,7 +124,7 @@ export default function MentionsLegalesPage() {
               </p>
               <p className="text-gray-700 mb-4">
                 Les données collectées sur ce site sont destinées à l'entreprise
-                Taxi Nice Côte d'Azur et ne seront en aucun cas transmises à des
+                Taxi Nice 06 et ne seront en aucun cas transmises à des
                 tiers.
               </p>
 
@@ -191,14 +186,14 @@ export default function MentionsLegalesPage() {
                   </div>
                   <div className="flex items-center">
                     <MapPin className="w-5 h-5 text-primary mr-2" />
-                    <span className="text-gray-700">Nice, Côte d'Azur</span>
+                    <span className="text-gray-700">10 rue Blacas, 06000 Nice</span>
                   </div>
                 </div>
               </div>
 
               <div className="mt-8 p-4 bg-blue-50 border-l-4 border-blue-400 rounded">
                 <p className="text-sm text-blue-800">
-                  <strong>Dernière mise à jour :</strong> 15 janvier 2025
+                  <strong>Dernière mise à jour :</strong> 28 décembre 2026
                 </p>
               </div>
             </div>

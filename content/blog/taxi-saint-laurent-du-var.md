@@ -2,7 +2,7 @@
 title: "Taxi Saint-Laurent-du-Var : Aéroport Nice, Cap 3000 & Centre"
 date: "2026-10-13"
 updatedAt: "2026-10-21"
-excerpt: "Départs depuis Saint-Laurent-du-Var : Cap 3000, aéroport de Nice, gare et centre de Nice. Conseils de rendez-vous, sans remplacer les guides aéroport vers Cannes ou Antibes."
+excerpt: "Départs depuis Saint-Laurent-du-Var : Cap 3000, aéroport de Nice, gare et centre de Nice. Trajets vers Cannes ou Antibes et conseils pour organiser votre prise en charge."
 image: "/images/blog/taxi-saint-laurent-du-var.webp"
 imageAlt: "Berline noire sur une route littorale bordée de palmiers, avec la mer et des collines."
 category: "Taxi"
@@ -13,7 +13,7 @@ published: true
 
 **Saint-Laurent-du-Var** jouxte Nice et l’aéroport, de l’autre côté du Var. Résidents, clients de **Cap 3000** et voyageurs partent souvent vers Nice, l’aéroport ou l’ouest de la côte (Cannes, Antibes) sans dépendre d’un bus chargé le week-end.
 
-Cette page cible les courses **depuis Saint-Laurent-du-Var**. Elle ne remplace pas les articles « aéroport vers Cannes / Antibes » ni la page [taxi aéroport Nice](/services/taxi-aeroport-nice).
+Ce guide présente les courses **depuis Saint-Laurent-du-Var**. Pour vos transferts aéroport, consultez notre service [taxi aéroport Nice](/services/taxi-aeroport-nice).
 
 <div class="kpi-strip">
   <span class="badge success">🚗 Saint-Laurent-du-Var</span>
