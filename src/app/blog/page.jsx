@@ -2,6 +2,11 @@ import Footer from "@/components/Footer.jsx";
 import Navbar from "@/components/Navbar.jsx";
 import SEOBreadcrumb from "@/components/SEOBreadcrumb.jsx";
 import { getAllPosts } from "@/lib/blog";
+import { generateBlogListingMetadata } from "./metadata";
+import {
+  getPageHref,
+  resolveBlogListing,
+} from "@/lib/blogListing";
 import blogCategories, {
   getCategoryIdFromArticleCategory,
   getCategoryById,
@@ -18,10 +23,13 @@ import {
 } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 
 export const revalidate = 3600;
 
-const POSTS_PER_PAGE = 9;
+export async function generateMetadata({ searchParams }) {
+  return generateBlogListingMetadata(searchParams);
+}
 
 function formatDate(dateString) {
   const date = new Date(dateString);
@@ -32,49 +40,24 @@ function formatDate(dateString) {
   });
 }
 
-function getPageHref(page, categoryId) {
-  const params = new URLSearchParams();
-
-  if (categoryId) {
-    params.set("category", categoryId);
-  }
-
-  if (page > 1) {
-    params.set("page", String(page));
-  }
-
-  const query = params.toString();
-  return query ? `/blog?${query}` : "/blog";
-}
-
 export default async function BlogPage({ searchParams }) {
   const allPosts = getAllPosts();
   const resolvedSearchParams = await searchParams;
-  const selectedCategoryId = resolvedSearchParams?.category || null;
-  const requestedPage = Number.parseInt(resolvedSearchParams?.page || "1", 10);
-  const selectedCategory = selectedCategoryId
-    ? getCategoryById(selectedCategoryId)
-    : null;
+  const listing = resolveBlogListing(resolvedSearchParams, allPosts);
 
-  // Filtrer les articles selon la catégorie sélectionnée
-  let filteredPosts = allPosts;
-  if (selectedCategory) {
-    filteredPosts = allPosts.filter((post) => {
-      const postCategoryId = getCategoryIdFromArticleCategory(post.category);
-      return postCategoryId === selectedCategoryId;
-    });
+  if (!listing.ok) {
+    notFound();
   }
 
-  const totalPages = Math.max(1, Math.ceil(filteredPosts.length / POSTS_PER_PAGE));
-  const currentPage = Number.isFinite(requestedPage)
-    ? Math.min(Math.max(requestedPage, 1), totalPages)
-    : 1;
-  const startIndex = (currentPage - 1) * POSTS_PER_PAGE;
-  const displayedPosts = filteredPosts.slice(
-    startIndex,
-    startIndex + POSTS_PER_PAGE
-  );
-  const hasPagination = filteredPosts.length > POSTS_PER_PAGE;
+  const {
+    selectedCategoryId,
+    selectedCategory,
+    filteredPosts,
+    displayedPosts,
+    totalPages,
+    currentPage,
+    hasPagination,
+  } = listing;
 
   const breadcrumbItems = [
     {
@@ -341,17 +324,21 @@ export default async function BlogPage({ searchParams }) {
               className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-3"
               aria-label="Pagination des articles du blog"
             >
-              <Link
-                href={getPageHref(currentPage - 1, selectedCategoryId)}
-                className={`px-4 py-2 rounded-lg border text-sm font-semibold transition-colors ${
-                  currentPage === 1
-                    ? "pointer-events-none border-gray-200 text-gray-300 bg-gray-50"
-                    : "border-gray-300 text-gray-700 bg-white hover:bg-gray-100"
-                }`}
-                aria-disabled={currentPage === 1}
-              >
-                ← Articles récents
-              </Link>
+              {currentPage === 1 ? (
+                <span
+                  className="px-4 py-2 rounded-lg border text-sm font-semibold pointer-events-none border-gray-200 text-gray-300 bg-gray-50"
+                  aria-disabled="true"
+                >
+                  ← Articles récents
+                </span>
+              ) : (
+                <Link
+                  href={getPageHref(currentPage - 1, selectedCategoryId)}
+                  className="px-4 py-2 rounded-lg border text-sm font-semibold transition-colors border-gray-300 text-gray-700 bg-white hover:bg-gray-100"
+                >
+                  ← Articles récents
+                </Link>
+              )}
 
               <div className="flex flex-wrap items-center justify-center gap-2">
                 {Array.from({ length: totalPages }, (_, index) => {
@@ -375,17 +362,21 @@ export default async function BlogPage({ searchParams }) {
                 })}
               </div>
 
-              <Link
-                href={getPageHref(currentPage + 1, selectedCategoryId)}
-                className={`px-4 py-2 rounded-lg border text-sm font-semibold transition-colors ${
-                  currentPage === totalPages
-                    ? "pointer-events-none border-gray-200 text-gray-300 bg-gray-50"
-                    : "border-gray-300 text-gray-700 bg-white hover:bg-gray-100"
-                }`}
-                aria-disabled={currentPage === totalPages}
-              >
-                Articles anciens →
-              </Link>
+              {currentPage === totalPages ? (
+                <span
+                  className="px-4 py-2 rounded-lg border text-sm font-semibold pointer-events-none border-gray-200 text-gray-300 bg-gray-50"
+                  aria-disabled="true"
+                >
+                  Articles anciens →
+                </span>
+              ) : (
+                <Link
+                  href={getPageHref(currentPage + 1, selectedCategoryId)}
+                  className="px-4 py-2 rounded-lg border text-sm font-semibold transition-colors border-gray-300 text-gray-700 bg-white hover:bg-gray-100"
+                >
+                  Articles anciens →
+                </Link>
+              )}
             </nav>
           )}
         </div>
