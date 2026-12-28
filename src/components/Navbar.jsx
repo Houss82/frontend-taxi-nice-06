@@ -52,6 +52,20 @@ export default function Navbar() {
   }, []);
 
   useEffect(() => {
+    function handleEscape(event) {
+      if (event.key !== "Escape") return;
+      setIsServicesOpen(false);
+      setIsSectorsOpen(false);
+      setIsMenuOpen(false);
+    }
+
+    document.addEventListener("keydown", handleEscape);
+    return () => {
+      document.removeEventListener("keydown", handleEscape);
+    };
+  }, []);
+
+  useEffect(() => {
     if (!isMenuOpen) {
       setIsMobileServicesOpen(false);
       setIsMobileSectorsOpen(false);
@@ -83,11 +97,15 @@ export default function Navbar() {
           {/* Services Dropdown */}
           <div className="relative" ref={servicesRef}>
             <button
+              type="button"
               onClick={() => {
                 setIsServicesOpen(!isServicesOpen);
                 setIsSectorsOpen(false);
               }}
               className="text-black hover:text-primary font-medium flex items-center gap-1 text-sm xl:text-base whitespace-nowrap"
+              aria-expanded={isServicesOpen}
+              aria-controls="nav-services-menu"
+              aria-haspopup="true"
             >
               SERVICES
               <ChevronDown
@@ -97,15 +115,12 @@ export default function Navbar() {
               />
             </button>
 
-            <AnimatePresence>
-              {isServicesOpen && (
-                <motion.div
-                  initial={{ opacity: 0, y: -10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -10 }}
-                  transition={{ duration: 0.2 }}
-                  className="absolute top-full left-0 mt-2 w-64 bg-white border border-gray-200 rounded-lg shadow-lg py-2 z-50"
-                >
+            <div
+              id="nav-services-menu"
+              className={`absolute top-full left-0 mt-2 w-64 bg-white border border-gray-200 rounded-lg shadow-lg py-2 z-50 ${
+                isServicesOpen ? "block" : "hidden"
+              }`}
+            >
                   <Link
                     href="/services/taxi-aeroport-nice"
                     className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors text-sm"
@@ -215,19 +230,21 @@ export default function Navbar() {
                       <span>Tous les services</span>
                     </div>
                   </Link>
-                </motion.div>
-              )}
-            </AnimatePresence>
+            </div>
           </div>
 
           {/* Secteurs Dropdown */}
           <div className="relative" ref={sectorsRef}>
             <button
+              type="button"
               onClick={() => {
                 setIsSectorsOpen(!isSectorsOpen);
                 setIsServicesOpen(false);
               }}
               className="text-black hover:text-primary font-medium flex items-center gap-1 text-sm xl:text-base whitespace-nowrap"
+              aria-expanded={isSectorsOpen}
+              aria-controls="nav-sectors-menu"
+              aria-haspopup="true"
             >
               NOS SECTEURS
               <ChevronDown
@@ -237,15 +254,12 @@ export default function Navbar() {
               />
             </button>
 
-            <AnimatePresence>
-              {isSectorsOpen && (
-                <motion.div
-                  initial={{ opacity: 0, y: -10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -10 }}
-                  transition={{ duration: 0.2 }}
-                  className="absolute top-full left-0 mt-2 w-64 bg-white border border-gray-200 rounded-lg shadow-lg py-2 z-50"
-                >
+            <div
+              id="nav-sectors-menu"
+              className={`absolute top-full left-0 mt-2 w-64 bg-white border border-gray-200 rounded-lg shadow-lg py-2 z-50 ${
+                isSectorsOpen ? "block" : "hidden"
+              }`}
+            >
                   <Link
                     href="/secteurs/nice-gare"
                     className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
@@ -327,6 +341,16 @@ export default function Navbar() {
                     </div>
                   </Link>
                   <Link
+                    href="/secteurs/monaco"
+                    className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
+                    onClick={() => setIsSectorsOpen(false)}
+                  >
+                    <div className="flex items-center space-x-3">
+                      <MapPin className="w-4 h-4 text-rose-600" />
+                      <span>Monaco</span>
+                    </div>
+                  </Link>
+                  <Link
                     href="/secteurs/saint-tropez"
                     className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
                     onClick={() => setIsSectorsOpen(false)}
@@ -345,9 +369,7 @@ export default function Navbar() {
                       <span>Tous nos secteurs</span>
                     </div>
                   </Link>
-                </motion.div>
-              )}
-            </AnimatePresence>
+            </div>
           </div>
 
           <Link
@@ -509,10 +531,13 @@ export default function Navbar() {
                     className="space-y-2"
                   >
                     <motion.button
+                      type="button"
                       onClick={() =>
                         setIsMobileServicesOpen(!isMobileServicesOpen)
                       }
                       className="flex items-center justify-between w-full px-4 py-3 rounded-xl bg-gradient-to-r from-green-50 to-emerald-50 text-gray-800 font-medium hover:from-green-100 hover:to-emerald-100 transition-all duration-300"
+                      aria-expanded={isMobileServicesOpen}
+                      aria-controls="nav-mobile-services-menu"
                       whileHover={{ scale: 1.02 }}
                       whileTap={{ scale: 0.98 }}
                     >
@@ -531,6 +556,7 @@ export default function Navbar() {
                     <AnimatePresence>
                       {isMobileServicesOpen && (
                         <motion.div
+                          id="nav-mobile-services-menu"
                           initial={{ opacity: 0, height: 0 }}
                           animate={{ opacity: 1, height: "auto" }}
                           exit={{ opacity: 0, height: 0 }}
@@ -799,8 +825,11 @@ export default function Navbar() {
                 className="space-y-2"
               >
                 <motion.button
+                  type="button"
                   onClick={() => setIsMobileSectorsOpen(!isMobileSectorsOpen)}
                   className="flex items-center justify-between w-full px-4 py-3 rounded-xl bg-gradient-to-r from-blue-50 to-indigo-50 text-gray-800 font-medium hover:from-blue-100 hover:to-indigo-100 transition-all duration-300"
+                  aria-expanded={isMobileSectorsOpen}
+                  aria-controls="nav-mobile-sectors-menu"
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
                 >
@@ -819,6 +848,7 @@ export default function Navbar() {
                 <AnimatePresence>
                   {isMobileSectorsOpen && (
                     <motion.div
+                      id="nav-mobile-sectors-menu"
                       initial={{ opacity: 0, height: 0 }}
                       animate={{ opacity: 1, height: "auto" }}
                       exit={{ opacity: 0, height: 0 }}
@@ -929,6 +959,19 @@ export default function Navbar() {
                         >
                           <MapPin className="w-4 h-4 text-red-500" />
                           <span className="text-sm">Menton</span>
+                        </Link>
+                      </motion.div>
+                      <motion.div
+                        whileHover={{ x: 5 }}
+                        transition={{ duration: 0.2 }}
+                      >
+                        <Link
+                          href="/secteurs/monaco"
+                          className="flex items-center space-x-3 px-3 py-2 rounded-lg hover:bg-blue-50 text-gray-700 hover:text-primary transition-all duration-200"
+                          onClick={() => setIsMenuOpen(false)}
+                        >
+                          <MapPin className="w-4 h-4 text-rose-600" />
+                          <span className="text-sm">Monaco</span>
                         </Link>
                       </motion.div>
                       <motion.div
